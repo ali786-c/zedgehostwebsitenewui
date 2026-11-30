@@ -4,6 +4,7 @@ import { ProductPage } from './ProductPage';
 
 import { cloudPage } from '../content/cloud';
 import { sharedHostingPage } from '../content/shared';
+import { websiteDevelopmentPage } from '../content/websiteDevelopment';
 import { wordpressHostingPage } from '../content/wordpress';
 import { linuxVpsPage } from '../content/vps';
 import { resellerHostingPage, windowsResellerPage } from '../content/reseller';
@@ -37,6 +38,10 @@ function productRoute(data: ProductPageData, currentPath: string): ComponentType
 }
 
 export const CloudHostingPage = productRoute(cloudPage, 'cloud-hosting.html');
+export const WebsiteDevelopmentPage = productRoute(
+  websiteDevelopmentPage,
+  'website-development.html',
+);
 export const SharedHostingPage = productRoute(sharedHostingPage, 'shared-hosting.html');
 export const WordPressHostingPage = productRoute(
   wordpressHostingPage,

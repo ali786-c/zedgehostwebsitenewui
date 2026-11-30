@@ -21,6 +21,94 @@
   "subtitle": "Practical guides about web hosting in Pakistan — written to answer the questions people actually search for, with real prices and no jargon. New guides are added regularly.",
   "cards": [
     {
+      "href": "blog-start-reseller-hosting-business-pakistan-2027.html",
+      "category": "Hosting Guides",
+      "title": "How to Start a Reseller Hosting Business in Pakistan (2027): A Practical Guide",
+      "description": "Start a reseller hosting business in Pakistan in 2027: how reseller hosting works, WHM and white-label setup, WHMCS billing, pricing your packages, and getting your first clients. Reseller plans from Rs 624 per month at ZedgeHost.",
+      "meta": "29 November 2026 · 8 min read",
+      "ctaLabel": "Read the guide"
+    },
+    {
+      "href": "blog-web-hosting-cost-pakistan-2027.html",
+      "category": "Hosting Guides",
+      "title": "How Much Does Web Hosting Cost in Pakistan in 2027? (Prices Explained)",
+      "description": "Web hosting in Pakistan in 2027 starts at Rs 1,499 per year for shared hosting and Rs 1,699 per month for VPS. Real 2027 prices, your total first-year cost with a domain, and how to choose the right plan.",
+      "meta": "28 November 2026 · 7 min read",
+      "ctaLabel": "Read the guide"
+    },
+    {
+      "href": "blog-why-pakistani-business-website-needs-ssl.html",
+      "category": "Security Guides",
+      "title": "Why Every Pakistani Business Website Needs SSL (2026): What Free SSL Covers",
+      "description": "Why every Pakistani business website needs SSL, even if it sells nothing online: what free SSL covers, what it does not cover, free vs paid SSL, and how to get free SSL with hosting from Rs 1,499 per year at ZedgeHost.",
+      "meta": "27 November 2026 · 7 min read",
+      "ctaLabel": "Read the guide"
+    },
+    {
+      "href": "blog-choose-domain-name-pakistani-business.html",
+      "category": "Domain Guides",
+      "title": "How to Choose a Domain Name for a Pakistani Business (2026): A Practical Checklist",
+      "description": "How to choose a domain name for a Pakistani business: pick a short brandable name, choose between .com and .pk, check availability, and avoid the 6 common mistakes. A .com costs Rs 2,999 for the first year and a .pk costs Rs 4,999 for 2 years at ZedgeHost.",
+      "meta": "26 November 2026 · 7 min read",
+      "ctaLabel": "Read the guide"
+    },
+    {
+      "href": "blog-vps-server-locations-explained.html",
+      "category": "Hosting Guides",
+      "title": "VPS Server Locations Explained (2026): How to Choose New Jersey, Los Angeles or Dallas",
+      "description": "VPS server locations explained: New Jersey, Los Angeles and Dallas compared. Pick the location closest to your users, learn when location matters less, and see ZedgeHost VPS plans from Rs 1,699 per month.",
+      "meta": "25 November 2026 · 7 min read",
+      "ctaLabel": "Read the guide"
+    },
+    {
+      "href": "blog-what-is-cloud-hosting.html",
+      "category": "Hosting Guides",
+      "title": "What Is Cloud Hosting and When Do You Need It? (2026): A Simple Guide for Pakistan",
+      "description": "What is cloud hosting, and when do you need it? A simple guide for Pakistan: how it works, cloud vs shared vs VPS, the 6 signs you have outgrown shared hosting, and ZedgeHost cloud prices from Rs 9,999 per year.",
+      "meta": "24 November 2026 · 7 min read",
+      "ctaLabel": "Read the guide"
+    },
+    {
+      "href": "blog-move-website-new-host-without-downtime.html",
+      "category": "Hosting Guides",
+      "title": "How to Move Your Website to a New Host Without Downtime (2026): Free Migration, Step by Step",
+      "description": "Move your website to a new host without downtime: set up hosting, copy files and database, test before DNS, then switch. Free migration is included in every ZedgeHost plan, from Rs 1,499 per year.",
+      "meta": "23 November 2026 · 7 min read",
+      "ctaLabel": "Read the guide"
+    },
+    {
+      "href": "blog-start-wordpress-blog-pakistan.html",
+      "category": "WordPress Guides",
+      "title": "How to Start a WordPress Blog in Pakistan (2026): cPanel One-Click Install, Step by Step",
+      "description": "Start a WordPress blog in Pakistan with WordPress hosting from Rs 1,499 per year and a one-click install in cPanel. Domain, hosting, install steps, first settings and the real first-year cost.",
+      "meta": "22 November 2026 · 7 min read",
+      "ctaLabel": "Read the guide"
+    },
+    {
+      "href": "blog-register-pk-domain-pakistan.html",
+      "category": "Domain Guides",
+      "title": "How to Register a .pk Domain in Pakistan (2026): A Beginner's Checklist Before You Pay",
+      "description": "A .pk domain at ZedgeHost costs Rs 4,999 for 2 years, and PKNIC requires a 2-year minimum term. Which ending to pick, the owner details to get right, and 7 mistakes to avoid before you pay.",
+      "meta": "21 November 2026 · 6 min read",
+      "ctaLabel": "Read the guide"
+    },
+    {
+      "href": "blog-shared-hosting-vs-vps-pakistan.html",
+      "category": "Hosting Guides",
+      "title": "Shared Hosting vs VPS Hosting: Which One Do You Need in Pakistan? (2026)",
+      "description": "Shared hosting in Pakistan starts at Rs 1,499 per year and VPS hosting at Rs 1,699 per month. Real prices, dedicated vs shared resources, and which one fits your website.",
+      "meta": "20 November 2026 · 7 min read",
+      "ctaLabel": "Read the guide"
+    },
+    {
+      "href": "blog-pay-hosting-jazzcash-easypaisa-pakistan.html",
+      "category": "Hosting Guides",
+      "title": "Can I Pay for Web Hosting with JazzCash or Easypaisa in Pakistan? (2026): PKR Payments Explained",
+      "description": "Pay for web hosting in Pakistan with JazzCash or Easypaisa in PKR at ZedgeHost. Plans from Rs 1,499 per year, plus Raast and bank transfer. How to pay, step by step.",
+      "meta": "12 November 2026 · 6 min read",
+      "ctaLabel": "Read the guide"
+    },
+    {
       "href": "blog-buy-cheap-com-domain-pakistan.html",
       "category": "Domain Guides",
       "title": "How to Buy a Cheap .com Domain in Pakistan (2026): Steps, Price & What to Check Before You Buy",

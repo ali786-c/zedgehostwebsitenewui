@@ -16,6 +16,8 @@ export interface Cta {
 
 export interface HeroData {
   eyebrow?: string;
+  /** Seasonal campaign styling for the hero (e.g. 'blackfriday' renders the orange sale badge). */
+  campaign?: 'blackfriday';
   title: string;
   subtitle?: string;
   priceFrom?: number;
@@ -29,7 +31,21 @@ export interface HeroData {
   showDomainSearch?: boolean;
   /** Helper line above the domain search form (legacy pages word it differently). */
   searchLabel?: string;
+  /** When set, the hero shows a full-width search band (form + TLD price pills)
+      above the grid instead of the in-column search form. */
+  tldPills?: {
+    tld: string;
+    price: string;
+    period: string;
+    /** Discounted price shown in place of `price` (regular price is struck through). */
+    promoPrice?: string;
+    /** Promo code shown in the hero promo strip with a copy button. */
+    promoCode?: string;
+  }[];
   variant?: 'light' | 'dark';
+  /** When the hero image has a transparent background, the media frame goes
+      borderless so the image blends into the section instead of sitting in a box. */
+  transparentImage?: boolean;
 }
 
 export interface HostingType {
@@ -40,17 +56,48 @@ export interface HostingType {
   popular?: boolean;
 }
 
+/** One card on the Black Friday deals grid. Only real discounts get a badge;
+    regular-price products (VPS, Cloud) show their price with no badge. */
+export interface DealCard {
+  icon: IconName;
+  /** Discount badge (e.g. '50% OFF'); omit for regular-price cards. */
+  badge?: string;
+  /** Featured card (lighter dark background on black sections). */
+  featured?: boolean;
+  title: string;
+  description: string;
+  /** Sale price, e.g. 'Rs 4,999'. */
+  price: string;
+  /** Regular price shown struck through next to the sale price. */
+  wasPrice?: string;
+  /** Billing period shown after the price, e.g. '/year'. */
+  period: string;
+  features: string[];
+  ctaLabel: string;
+  href: string;
+}
+
 export interface PlanSpec {
   value: string;
   label: string;
+  /** Renders the row as a highlighted offer row (e.g. a free domain). */
+  highlight?: boolean;
+  /** False renders the row muted with a close icon (feature not included). */
+  included?: boolean;
 }
 
-export type BillingPeriod = 'yearly' | 'monthly';
+export type BillingPeriod = 'yearly' | 'monthly' | 'one-time';
 
 export interface Plan {
   name: string;
   tagline: string;
   price: number;
+  /** When set, the card shows this regular price struck through before the current price. */
+  wasPrice?: number;
+  /** Small label shown before the price (e.g. 'Starting at'). */
+  pricePrefix?: string;
+  /** When set, this text replaces the formatted price entirely (e.g. 'Contact Us'). */
+  priceLabel?: string;
   billing: BillingPeriod;
   note: string;
   ctaHref: string;
@@ -235,6 +282,7 @@ export interface BlogCardData {
   description: string;
   meta: string;
   ctaLabel: string;
+  image?: string;
 }
 
 export interface BlogIndexData {

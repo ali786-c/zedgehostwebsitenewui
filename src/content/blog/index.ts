@@ -1,6 +1,15 @@
 import type { ArticleInline, BlogCardData, BlogIndexData, BlogPostData, SeoData } from '../types';
 
 import buyCheapDomain from './posts/blog-buy-cheap-com-domain-pakistan.json';
+import payJazzcash from './posts/blog-pay-hosting-jazzcash-easypaisa-pakistan.json';
+import registerPkDomain from './posts/blog-register-pk-domain-pakistan.json';
+import startWordpressBlog from './posts/blog-start-wordpress-blog-pakistan.json';
+import moveWebsite from './posts/blog-move-website-new-host-without-downtime.json';
+import cloudHosting from './posts/blog-what-is-cloud-hosting.json';
+import vpsLocations from './posts/blog-vps-server-locations-explained.json';
+import chooseDomainName from './posts/blog-choose-domain-name-pakistani-business.json';
+import businessNeedsSsl from './posts/blog-why-pakistani-business-website-needs-ssl.json';
+import sharedVsVps from './posts/blog-shared-hosting-vs-vps-pakistan.json';
 import hostingBahawalpur from './posts/blog-cheap-web-hosting-bahawalpur.json';
 import hostingFaisalabad from './posts/blog-cheap-web-hosting-faisalabad.json';
 import hostingHyderabad from './posts/blog-cheap-web-hosting-hyderabad.json';
@@ -14,6 +23,8 @@ import hostingQuetta from './posts/blog-cheap-web-hosting-quetta.json';
 import hostingRawalpindi from './posts/blog-cheap-web-hosting-rawalpindi.json';
 import hostingSialkot from './posts/blog-cheap-web-hosting-sialkot.json';
 import hostingCost from './posts/blog-web-hosting-cost-pakistan.json';
+import hostingCost2027 from './posts/blog-web-hosting-cost-pakistan-2027.json';
+import startResellerBusiness from './posts/blog-start-reseller-hosting-business-pakistan-2027.json';
 import listingJson from './listing.json';
 
 interface RawPost {
@@ -48,7 +59,7 @@ interface RawListing {
   cards: BlogCardData[];
 }
 
-const HERO = { src: '/assets/img/blog-hosting.webp', alt: 'ZedgeHost hosting servers' };
+const HERO = { src: '/assets/img/blog-listing.webp', alt: 'ZedgeHost hosting guides for Pakistan' };
 
 function toPost(raw: RawPost): BlogPostData {
   const seo: SeoData = {
@@ -93,6 +104,17 @@ const rawPosts: RawPost[] = [
   hostingLahore,
   hostingCost,
   buyCheapDomain,
+  sharedVsVps,
+  payJazzcash,
+  registerPkDomain,
+  startWordpressBlog,
+  moveWebsite,
+  cloudHosting,
+  vpsLocations,
+  chooseDomainName,
+  businessNeedsSsl,
+  hostingCost2027,
+  startResellerBusiness,
 ] as unknown as RawPost[];
 
 /** Newest first, matching the legacy listing order. */
@@ -102,7 +124,11 @@ export const blogPosts: BlogPostData[] = rawPosts
 
 const rawListing = listingJson as unknown as RawListing;
 
-const cards: BlogCardData[] = rawListing.cards.map((card) => ({ ...card }));
+const cards: BlogCardData[] = rawListing.cards.map((card) => {
+  const slug = card.href.replace(/\.html$/, '');
+  const post = blogPosts.find((entry) => entry.slug === slug);
+  return { ...card, image: post?.hero.src };
+});
 
 export const blogIndex: BlogIndexData = {
   title: rawListing.h1,

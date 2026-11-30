@@ -1,12 +1,19 @@
 import type { Plan } from '../types';
 
 /** Starter to Enterprise shared hosting plans, used by Home and Shared Hosting. */
-const sharedSpecs = (websites: string, storage: string, emails: string, databases: string) => [
+const sharedSpecs = (
+  websites: string,
+  storage: string,
+  emails: string,
+  databases: string,
+  freeDomain = false,
+) => [
   { value: websites, label: websites === '1' ? 'Website' : 'Websites' },
   { value: storage, label: 'NVMe Storage' },
   { value: 'Unmetered', label: 'Bandwidth' },
   { value: emails, label: 'Email Accounts' },
   { value: databases, label: 'MySQL Databases' },
+  ...(freeDomain ? [{ value: 'Free', label: '.com Domain', highlight: true }] : []),
   { value: '2', label: 'FTP Accounts' },
   { value: 'Free', label: 'SSL Certificate' },
   { value: '24/7', label: 'Dedicated Support' },
@@ -30,7 +37,7 @@ export const sharedHostingPlans: Plan[] = [
         '99.9% Uptime Guarantee',
         'LiteSpeed Web Server',
         'phpMyAdmin Database Manager',
-        'Automated Daily Backups',
+        'Automated Weekly Backups',
         'DDoS Protection & Web Firewall',
         'Webmail Suite (Roundcube)',
         'Git Version Control & Cronjobs',
@@ -50,7 +57,7 @@ export const sharedHostingPlans: Plan[] = [
         '99.9% Uptime Guarantee',
         'LiteSpeed Web Server',
         'phpMyAdmin Database Manager',
-        'Automated Daily Backups',
+        'Automated Weekly Backups',
         'DDoS Protection & Web Firewall',
         'Webmail Suite (Roundcube)',
         'Git Version Control & Cronjobs',
@@ -67,13 +74,14 @@ export const sharedHostingPlans: Plan[] = [
       badge: 'Popular',
       specs: sharedSpecs('20', '100 GB', '50', 'Unlimited'),
       more: [
+        'Free .com Domain (1st year)',
         'Free cPanel Control Panel',
         'Free Website Migration',
         '99.9% Uptime Guarantee',
         '2X Faster LiteSpeed Turbo',
         'CloudLinux Resource Isolation',
         'phpMyAdmin Database Manager',
-        'Automated Daily Backups',
+        'Automated Weekly Backups',
         'Advanced DDoS & Anti-Malware',
         'SSH Terminal Access & Git',
         'Unlimited Subdomains & Cronjobs',
@@ -82,7 +90,8 @@ export const sharedHostingPlans: Plan[] = [
     {
       name: 'Enterprise Plan',
       tagline: 'Unmetered power & max dedicated resources',
-      price: 9999,
+      price: 4999,
+      wasPrice: 9999,
       billing: 'yearly',
       note: '{price} per year on renewal',
       ctaHref: 'https://my.zedgehost.com/index.php?rp=/store/web-hosting/enterprise',
@@ -101,6 +110,7 @@ export const sharedHostingPlans: Plan[] = [
         { value: 'Multi-Language', label: 'Python, Node.js, PHP' },
       ],
       more: [
+        'Free .com Domain (1st year)',
         'Free cPanel Control Panel',
         'VIP White-Glove Migration',
         '99.99% Uptime SLA',
@@ -108,7 +118,7 @@ export const sharedHostingPlans: Plan[] = [
         'Max Dedicated CPU & RAM',
         'CloudLinux Account Isolation',
         'phpMyAdmin Database Manager',
-        'Daily Backups & 1-Click Restore',
+        'Weekly Backups & 1-Click Restore',
         'Enterprise DDoS & Imunify360',
         'SSH Terminal, Git & WP-CLI',
         'Unlimited Subdomains & Cronjobs',

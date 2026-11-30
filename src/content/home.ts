@@ -22,8 +22,20 @@ export const homeHero: HeroData = {
   ticks: ['Free SSL certificate', 'cPanel included', '24/7 local support'],
   primaryCta: { label: 'Get Started', href: '#plans' },
   secondaryCta: { label: 'View Hosting Plans', href: 'shared-hosting.html' },
-  image: { src: '/assets/img/hosting.webp', alt: 'ZedgeHost web hosting in Pakistan' },
+  image: { src: '/assets/img/hero-home-v3.webp', alt: 'ZedgeHost web hosting in Pakistan' },
+  transparentImage: true,
   showDomainSearch: true,
+  variant: 'dark',
+  tldPills: [
+    {
+      tld: '.com',
+      price: 'Rs 2,999',
+      period: 'for 1 year',
+      promoPrice: 'Rs 2,499',
+      promoCode: 'COM2499',
+    },
+    { tld: '.pk', price: 'Rs 4,999', period: 'for 2 years' },
+  ],
 };
 
 export const homeTrust: TrustItem[] = [
@@ -166,6 +178,11 @@ export const supportSection = {
       icon: 'phone' as const,
       title: 'Real Human Support, Day & Night',
       text: 'Get help with hosting setup, migrations, SSL and technical issues — whenever you need it.',
+    },
+    {
+      icon: 'refresh' as const,
+      title: 'Free Website Migration',
+      text: 'Moving to ZedgeHost is easy: our team migrates your website for free, with zero downtime and no hassle.',
     },
   ],
   cta: { label: 'Explore Our Support', href: 'https://my.zedgehost.com/contact.php' },

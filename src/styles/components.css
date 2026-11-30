@@ -29,27 +29,27 @@
 }
 
 .zh-btn--primary {
-  background: var(--zh-green);
-  border-color: var(--zh-green);
+  background: var(--zh-blue);
+  border-color: var(--zh-blue);
   color: #fff;
-  box-shadow: 0 8px 20px rgba(42, 134, 46, 0.22);
+  box-shadow: 0 8px 20px rgba(0, 51, 198, 0.22);
 }
 
 .zh-btn--primary:hover {
-  background: var(--zh-green-dark);
-  border-color: var(--zh-green-dark);
+  background: var(--zh-blue-dark);
+  border-color: var(--zh-blue-dark);
   color: #fff;
 }
 
 .zh-btn--secondary {
-  background: var(--zh-deep);
-  border-color: var(--zh-deep);
+  background: var(--zh-navy);
+  border-color: var(--zh-navy);
   color: #fff;
 }
 
 .zh-btn--secondary:hover {
-  background: #072c0e;
-  border-color: #072c0e;
+  background: #050d29;
+  border-color: #050d29;
   color: #fff;
 }
 
@@ -60,20 +60,20 @@
 }
 
 .zh-btn--ghost:hover {
-  border-color: var(--zh-green);
-  color: var(--zh-green-dark);
+  border-color: var(--zh-blue);
+  color: var(--zh-blue-dark);
 }
 
 .zh-btn--on-dark {
   background: #fff;
   border-color: #fff;
-  color: var(--zh-deep);
+  color: var(--zh-navy);
 }
 
 .zh-btn--on-dark:hover {
-  background: var(--zh-mint);
-  border-color: var(--zh-mint);
-  color: var(--zh-deep);
+  background: var(--zh-sky);
+  border-color: var(--zh-sky);
+  color: var(--zh-navy);
 }
 
 .zh-btn--block {
@@ -103,15 +103,18 @@
   font-weight: 700;
   letter-spacing: 0.02em;
   line-height: 1.4;
+  /* Badges never wrap or squeeze: "Most Popular" stays on one line. */
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
-.zh-badge--green {
-  background: var(--zh-mint);
-  color: var(--zh-green-dark);
+.zh-badge--blue {
+  background: var(--zh-sky);
+  color: var(--zh-blue-dark);
 }
 
 .zh-badge--solid {
-  background: var(--zh-green);
+  background: var(--zh-blue);
   color: #fff;
 }
 
@@ -121,7 +124,7 @@
 }
 
 .zh-badge--deep {
-  background: var(--zh-deep);
+  background: var(--zh-navy);
   color: #fff;
 }
 
@@ -148,7 +151,7 @@
 
 .zh-card--hover:hover {
   transform: translateY(-4px);
-  border-color: #cfe2d3;
+  border-color: #d3ddf2;
   box-shadow: var(--zh-shadow-md);
 }
 
@@ -158,8 +161,8 @@
   width: 48px;
   height: 48px;
   border-radius: 14px;
-  background: var(--zh-mint);
-  color: var(--zh-green-dark);
+  background: var(--zh-sky);
+  color: var(--zh-blue-dark);
 }
 
 .zh-icon-tile--purple {
@@ -168,7 +171,7 @@
 }
 
 .zh-icon-tile--deep {
-  background: var(--zh-deep);
+  background: var(--zh-navy);
   color: #fff;
 }
 
@@ -192,7 +195,7 @@
   gap: var(--zh-space-4);
   width: 100%;
   padding: 16px 20px;
-  color: var(--zh-deep);
+  color: var(--zh-navy);
   font-size: var(--zh-fs-base);
   font-weight: 700;
   text-align: left;
@@ -200,7 +203,7 @@
 
 .zh-accordion__trigger svg {
   flex-shrink: 0;
-  color: var(--zh-green-dark);
+  color: var(--zh-blue-dark);
   transition: transform var(--zh-transition);
 }
 
@@ -216,7 +219,7 @@
 }
 
 .zh-accordion__item--open {
-  border-color: #cfe2d3;
+  border-color: #d3ddf2;
   box-shadow: var(--zh-shadow-sm);
 }
 
@@ -237,11 +240,14 @@
   padding: 8px 14px;
   border: 0;
   background: transparent;
+  /* Typed text must stay black: the dark hero sets white text, which the
+     input would otherwise inherit and turn invisible on the white pill. */
+  color: #000;
   font-size: var(--zh-fs-sm);
 }
 
 .zh-domain-search input::placeholder {
-  color: #8a998f;
+  color: #6b7280;
 }
 
 .zh-domain-search input:focus-visible {
@@ -249,8 +255,8 @@
 }
 
 .zh-domain-search:focus-within {
-  border-color: var(--zh-green);
-  box-shadow: 0 0 0 4px rgba(42, 134, 46, 0.12);
+  border-color: var(--zh-blue);
+  box-shadow: 0 0 0 4px rgba(0, 51, 198, 0.12);
 }
 
 /* ---------- Plan grid ---------- */
@@ -261,6 +267,13 @@
   justify-content: space-between;
   gap: var(--zh-space-4);
   margin-bottom: var(--zh-space-5);
+}
+
+/* Three-plan grids are centred and narrower than the container, so the
+   toolbar matches their exact width and centres with them. */
+.zh-plans__toolbar--3 {
+  max-width: calc(3 * 360px + 2 * var(--zh-space-4));
+  margin-inline: auto;
 }
 
 .zh-plans__period {
@@ -281,7 +294,7 @@
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: var(--zh-green);
+  background: var(--zh-blue);
 }
 
 .zh-plans__note {
@@ -293,7 +306,16 @@
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: var(--zh-space-4);
-  align-items: stretch;
+  /* Cards size to their own content: expanding "More Features" on one card
+     must not stretch the other cards taller. */
+  align-items: start;
+}
+
+/* Three-plan grids (cloud, reseller, email, builder): same card width as the
+   four-plan grids, with the group centred instead of leaving an empty column. */
+.zh-plans__grid--3 {
+  grid-template-columns: repeat(3, minmax(0, 360px));
+  justify-content: center;
 }
 
 .zh-plan {
@@ -315,9 +337,9 @@
 }
 
 .zh-plan--popular {
-  border-color: var(--zh-deep);
-  background: linear-gradient(165deg, var(--zh-deep) 0%, #072c0e 100%);
-  color: #d8e9dc;
+  border-color: var(--zh-navy);
+  background: linear-gradient(165deg, var(--zh-navy) 0%, #050d29 100%);
+  color: #d8e0f5;
   box-shadow: var(--zh-shadow-md);
 }
 
@@ -346,30 +368,61 @@
 }
 
 .zh-plan--popular .zh-plan__head p {
-  color: #a9c7b0;
+  color: #a9bce0;
 }
 
 .zh-plan__price {
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
   gap: 5px;
   margin: var(--zh-space-4) 0 4px;
-  color: var(--zh-deep);
+  color: var(--zh-navy);
   font-size: clamp(1.65rem, 2.4vw, 2rem);
   font-weight: 800;
   letter-spacing: -0.03em;
   line-height: 1.1;
 }
 
-.zh-plan__price span {
+.zh-plan__current {
+  white-space: nowrap;
+}
+
+/* Small label before the price (e.g. 'Starting at'); wraps above the amount
+   on narrow cards because the price row flex-wraps. */
+.zh-plan__price .zh-plan__prefix {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--zh-muted);
+}
+
+.zh-plan--popular .zh-plan__price .zh-plan__prefix {
+  color: #a9bce0;
+}
+
+.zh-plan__current span {
   font-size: 13px;
   font-weight: 500;
   letter-spacing: 0;
   color: var(--zh-muted);
 }
 
-.zh-plan--popular .zh-plan__price span {
-  color: #a9c7b0;
+.zh-plan__was {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: var(--zh-muted);
+  text-decoration: line-through;
+  white-space: nowrap;
+}
+
+.zh-plan--popular .zh-plan__current span {
+  color: #a9bce0;
+}
+
+.zh-plan--popular .zh-plan__was {
+  color: #a9bce0;
 }
 
 .zh-plan__note {
@@ -379,7 +432,7 @@
 }
 
 .zh-plan--popular .zh-plan__note {
-  color: #9abfa3;
+  color: #a9bce0;
 }
 
 .zh-plan__cta {
@@ -413,17 +466,67 @@
 
 .zh-plan--popular .zh-plan__specs li,
 .zh-plan--popular .zh-plan__specs strong {
-  color: #d8e9dc;
+  color: #d8e0f5;
 }
 
 .zh-plan__specs svg {
   margin-top: 2px;
   flex-shrink: 0;
-  color: var(--zh-green);
+  color: var(--zh-blue);
 }
 
 .zh-plan--popular .zh-plan__specs svg {
-  color: #7fe08c;
+  color: #4dd0e1;
+}
+
+/* Excluded spec row (feature not included): muted text with a close icon
+   instead of a check, on light and dark cards alike. */
+.zh-plan__specs li.zh-plan__spec--excluded {
+  opacity: 0.6;
+}
+
+.zh-plan__specs li.zh-plan__spec--excluded strong,
+.zh-plan--popular .zh-plan__specs li.zh-plan__spec--excluded strong {
+  color: var(--zh-muted);
+  font-weight: 600;
+}
+
+.zh-plan__specs li.zh-plan__spec--excluded svg {
+  color: #9aa7b8;
+}
+
+.zh-plan--popular .zh-plan__specs li.zh-plan__spec--excluded {
+  opacity: 0.55;
+}
+
+.zh-plan--popular .zh-plan__specs li.zh-plan__spec--excluded strong {
+  color: #a9bce0;
+}
+
+.zh-plan--popular .zh-plan__specs li.zh-plan__spec--excluded svg {
+  color: #7d8fb5;
+}
+
+/* Highlighted spec row (e.g. Free .com Domain): a tinted band that stands
+   out from the plain rows, on light and dark cards alike. */
+.zh-plan__specs li.zh-plan__spec--highlight,
+.zh-plan--popular .zh-plan__specs li.zh-plan__spec--highlight {
+  background: var(--zh-sky);
+  border-radius: 8px;
+  padding: 6px 10px;
+  margin: 0 -10px;
+  color: var(--zh-ink);
+  font-weight: 600;
+}
+
+.zh-plan__specs li.zh-plan__spec--highlight strong,
+.zh-plan--popular .zh-plan__specs li.zh-plan__spec--highlight strong {
+  color: var(--zh-blue);
+}
+
+.zh-plan__specs li.zh-plan__spec--highlight svg,
+.zh-plan--popular .zh-plan__specs li.zh-plan__spec--highlight svg {
+  color: var(--zh-blue);
 }
 
 .zh-plan__more {
@@ -441,14 +544,14 @@
   display: flex;
   align-items: center;
   gap: 6px;
-  color: var(--zh-green-dark);
+  color: var(--zh-blue-dark);
   font-weight: 700;
   cursor: pointer;
   list-style: none;
 }
 
 .zh-plan--popular .zh-plan__more summary {
-  color: #9be7a4;
+  color: #9db8ff;
 }
 
 .zh-plan__more summary::-webkit-details-marker {
@@ -471,7 +574,123 @@
 }
 
 .zh-plan--popular .zh-plan__more ul {
-  color: #c6dccb;
+  color: #c6cfe9;
+}
+
+/* Dark pricing cards on black sections (Black Friday page, Hostinger style):
+   near-black cards #101011, featured (popular) card lighter #2F2F33, white
+   prices, grey struck prices #9D9EA4, green ticks #009E5B. Regular card
+   buttons are outline-white; the featured card button is purple #673DE6. */
+.zh-section--black .zh-plans__period {
+  background: #101011;
+  border-color: #2a2a2d;
+  color: #fff;
+}
+
+.zh-section--black .zh-plans__period::before {
+  background: #ff4646;
+}
+
+.zh-section--black .zh-plans__note {
+  color: #9d9ea4;
+}
+
+.zh-section--black .zh-plan {
+  background: #101011;
+  border-color: #1c1c1d;
+  border-radius: 24px;
+  box-shadow: none;
+}
+
+.zh-section--black .zh-plan:hover {
+  border-color: #333;
+  box-shadow: none;
+}
+
+.zh-section--black .zh-plan h3 {
+  color: #fff;
+}
+
+.zh-section--black .zh-plan__head p {
+  color: #9d9ea4;
+}
+
+.zh-section--black .zh-plan__price {
+  color: #fff;
+}
+
+.zh-section--black .zh-plan__current span {
+  color: #9d9ea4;
+}
+
+.zh-section--black .zh-plan__was {
+  color: #9d9ea4;
+}
+
+.zh-section--black .zh-plan__note {
+  color: #9d9ea4;
+}
+
+.zh-section--black .zh-plan .zh-btn--primary {
+  background: transparent;
+  border-color: #fff;
+  color: #fff;
+  box-shadow: none;
+}
+
+.zh-section--black .zh-plan .zh-btn--primary:hover {
+  background: #fff;
+  border-color: #fff;
+  color: #000;
+}
+
+.zh-section--black .zh-plan__specs {
+  border-top-color: #232326;
+}
+
+.zh-section--black .zh-plan__specs li {
+  color: #c9ccd4;
+}
+
+.zh-section--black .zh-plan__specs strong {
+  color: #fff;
+}
+
+.zh-section--black .zh-plan__specs svg {
+  color: #009e5b;
+}
+
+.zh-section--black .zh-plan__more {
+  border-top-color: #232326;
+}
+
+.zh-section--black .zh-plan__more summary {
+  color: #fff;
+}
+
+.zh-section--black .zh-plan__more ul {
+  color: #c9ccd4;
+}
+
+.zh-section--black .zh-plan--popular {
+  background: #2f2f33;
+  border-color: #3a3a3e;
+}
+
+.zh-section--black .zh-plan--popular .zh-btn--on-dark {
+  background: #673de6;
+  border-color: #673de6;
+  color: #fff;
+}
+
+.zh-section--black .zh-plan--popular .zh-btn--on-dark:hover {
+  background: #5a33d6;
+  border-color: #5a33d6;
+  color: #fff;
+}
+
+.zh-section--black .zh-plan--popular .zh-plan__specs svg {
+  color: #009e5b;
 }
 
 @media (max-width: 1100px) {
@@ -497,5 +716,138 @@
 
   .zh-domain-search .zh-btn {
     width: 100%;
+  }
+}
+
+/* 11.11 sale popup — shown once per new visitor */
+.zh-sale-popup {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.zh-sale-popup__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(8, 20, 59, 0.72);
+}
+
+.zh-sale-popup__card {
+  position: relative;
+  width: min(440px, 100%);
+  background:
+    radial-gradient(120% 60% at 50% 0%, rgba(77, 208, 225, 0.22) 0%, rgba(77, 208, 225, 0) 60%),
+    linear-gradient(160deg, var(--zh-navy) 0%, var(--zh-blue) 100%);
+  color: #fff;
+  border-radius: var(--zh-radius-lg);
+  padding: 20px 28px 28px;
+  text-align: center;
+  box-shadow: 0 24px 64px rgba(8, 20, 59, 0.45);
+  animation: zh-sale-popup-in 0.25s ease-out;
+}
+
+.zh-sale-popup__media {
+  margin: 0 0 4px;
+}
+
+.zh-sale-popup__media img {
+  display: block;
+  width: min(320px, 100%);
+  height: auto;
+  margin: 0 auto;
+}
+
+@keyframes zh-sale-popup-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.zh-sale-popup__close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 0;
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.zh-sale-popup__badges {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 4px;
+}
+
+.zh-sale-popup__badge {
+  display: inline-block;
+  background: #ffa726;
+  color: var(--zh-navy);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  padding: 6px 14px;
+  border-radius: var(--zh-radius-pill);
+  font-size: 14px;
+}
+
+.zh-sale-popup__badge--off {
+  background: #fff;
+  color: var(--zh-navy);
+}
+
+.zh-sale-popup__title {
+  margin: 16px 0 8px;
+  font-size: 26px;
+  line-height: 1.2;
+  color: #fff;
+}
+
+.zh-sale-popup__price {
+  margin: 0;
+  font-size: 40px;
+  font-weight: 800;
+  color: #ffa726;
+}
+
+.zh-sale-popup__price span {
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.zh-sale-popup__perks {
+  margin: 12px 0 20px;
+  color: #d8e4ff;
+  font-size: 14px;
+}
+
+.zh-sale-popup__note {
+  margin: 12px 0 0;
+  color: #b9c4e8;
+  font-size: 13px;
+}
+
+@media (max-width: 640px) {
+  .zh-sale-popup__title {
+    font-size: 22px;
+  }
+
+  .zh-sale-popup__price {
+    font-size: 34px;
   }
 }

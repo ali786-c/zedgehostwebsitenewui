@@ -4,7 +4,7 @@
   overflow: hidden;
   padding-block: clamp(40px, 6vw, 80px) clamp(48px, 7vw, 96px);
   background:
-    radial-gradient(900px 480px at 82% 8%, rgba(42, 134, 46, 0.12), transparent 65%),
+    radial-gradient(900px 480px at 82% 8%, rgba(0, 51, 198, 0.12), transparent 65%),
     radial-gradient(700px 420px at 8% 92%, rgba(100, 77, 197, 0.08), transparent 60%),
     var(--zh-bg);
 }
@@ -40,14 +40,14 @@
 }
 
 .zh-hero__price strong {
-  color: var(--zh-deep);
+  color: var(--zh-navy);
   font-size: clamp(1.6rem, 2.6vw, 2.15rem);
   font-weight: 800;
   letter-spacing: -0.03em;
 }
 
 .zh-hero__price s {
-  color: #8a998f;
+  color: #8a94a6;
 }
 
 .zh-hero__actions {
@@ -65,7 +65,7 @@
 
 .zh-hero__search-label {
   margin-bottom: var(--zh-space-2);
-  color: var(--zh-deep);
+  color: var(--zh-navy);
   font-size: 13px;
   font-weight: 700;
 }
@@ -87,7 +87,7 @@
 }
 
 .zh-hero__ticks svg {
-  color: var(--zh-green);
+  color: var(--zh-blue);
 }
 
 .zh-hero__media {
@@ -106,6 +106,8 @@
 
 .zh-hero__media-frame img {
   width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
   border-radius: var(--zh-radius-lg);
   object-fit: cover;
 }
@@ -127,7 +129,7 @@
 
 .zh-hero__float strong {
   display: block;
-  color: var(--zh-deep);
+  color: var(--zh-navy);
   font-size: var(--zh-fs-base);
   line-height: 1.2;
 }
@@ -148,16 +150,16 @@
 }
 
 .zh-hero__float svg {
-  color: var(--zh-green);
+  color: var(--zh-blue);
 }
 
 /* Dark inner-page hero */
 .zh-hero--dark {
   background:
-    radial-gradient(800px 420px at 88% 10%, rgba(94, 205, 105, 0.16), transparent 60%),
+    radial-gradient(800px 420px at 88% 10%, rgba(77, 124, 254, 0.16), transparent 60%),
     radial-gradient(600px 380px at 4% 96%, rgba(100, 77, 197, 0.2), transparent 60%),
-    linear-gradient(155deg, var(--zh-deep) 0%, #06260b 100%);
-  color: #d7e8db;
+    linear-gradient(135deg, var(--zh-navy) 0%, #0033c6 100%);
+  color: #d7e0f5;
 }
 
 .zh-hero--dark h1 {
@@ -165,11 +167,11 @@
 }
 
 .zh-hero--dark .zh-hero__sub {
-  color: #b9d3be;
+  color: #b9c4e8;
 }
 
 .zh-hero--dark .zh-hero__price {
-  color: #a9c7b0;
+  color: #a9bce0;
 }
 
 .zh-hero--dark .zh-hero__price strong {
@@ -177,15 +179,15 @@
 }
 
 .zh-hero--dark .zh-hero__price s {
-  color: #86a68d;
+  color: #8a94a6;
 }
 
 .zh-hero--dark .zh-hero__ticks {
-  color: #c6dccb;
+  color: #c6cfe9;
 }
 
 .zh-hero--dark .zh-hero__ticks svg {
-  color: #7fe08c;
+  color: #4dd0e1;
 }
 
 .zh-hero--dark .zh-hero__media-frame {
@@ -193,8 +195,239 @@
   background: rgba(255, 255, 255, 0.06);
 }
 
-.zh-hero--dark .zh-hero__eyebrow {
-  color: #9be7a4;
+/* Transparent hero image: no frame at all — the image floats directly on the
+   section gradient, so it never looks like a pasted box. (Doubled class to
+   beat the .zh-hero--dark frame background above.) */
+.zh-hero__media-frame.zh-hero__media-frame--transparent {
+  padding: 0;
+  border: none;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+.zh-hero__media-frame.zh-hero__media-frame--transparent img {
+  border-radius: 0;
+}
+
+.zh-hero--dark .zh-eyebrow {
+  color: #9db8ff;
+}
+
+/* Black Friday hero — Hostinger homepage style (pixel-sampled 2026-11-20):
+   black-to-violet gradient, giant centred white headline, red discount pill
+   under the headline, white sale price, white CTA buttons. Red #FF4646 is
+   the discount accent; purple #673DE6 is used for featured buttons. */
+.zh-hero--blackfriday {
+  background:
+    radial-gradient(900px 480px at 12% 100%, rgba(107, 78, 216, 0.55), transparent 60%),
+    radial-gradient(900px 480px at 88% 100%, rgba(147, 135, 250, 0.45), transparent 60%),
+    linear-gradient(180deg, #010101 0%, #05030b 30%, #170e33 62%, #3d2687 100%);
+  color: #fff;
+}
+
+.zh-hero--blackfriday .zh-hero__grid {
+  grid-template-columns: minmax(0, 1fr);
+  text-align: center;
+}
+
+.zh-hero--blackfriday .zh-hero__grid > div:first-child {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.zh-hero--blackfriday h1 {
+  order: 1;
+  color: #fff;
+  font-size: clamp(3.25rem, 10vw, 8rem);
+  line-height: 1.02;
+}
+
+.zh-hero--blackfriday .zh-eyebrow {
+  order: 2;
+  margin-top: var(--zh-space-5);
+  margin-bottom: 0;
+  padding: 10px 22px;
+  border-radius: 20px;
+  background: #ff4646;
+  color: #fff;
+  font-size: var(--zh-fs-base);
+  letter-spacing: 0.08em;
+}
+
+.zh-hero--blackfriday .zh-eyebrow::before {
+  display: none;
+}
+
+.zh-hero--blackfriday .zh-hero__sub {
+  order: 3;
+  max-width: 640px;
+  margin-inline: auto;
+  color: #e8ecf7;
+}
+
+.zh-hero--blackfriday .zh-hero__price {
+  order: 4;
+  justify-content: center;
+  color: #b9c4e8;
+}
+
+.zh-hero--blackfriday .zh-hero__price strong {
+  color: #fff;
+}
+
+.zh-hero--blackfriday .zh-hero__price s {
+  color: #9d9ea4;
+}
+
+.zh-hero--blackfriday .zh-hero__actions {
+  order: 5;
+  justify-content: center;
+}
+
+.zh-hero--blackfriday .zh-btn--primary {
+  background: #fff;
+  border-color: #fff;
+  color: #000;
+  box-shadow: none;
+}
+
+.zh-hero--blackfriday .zh-btn--primary:hover {
+  background: #f0f0f0;
+  border-color: #f0f0f0;
+  color: #000;
+}
+
+.zh-hero--blackfriday .zh-hero__ticks {
+  order: 6;
+  justify-content: center;
+  color: #c6cfe9;
+}
+
+.zh-hero--blackfriday .zh-hero__ticks svg {
+  color: #009e5b;
+}
+
+/* Hostinger-style hero has no product image — text only. */
+.zh-hero--blackfriday .zh-hero__media {
+  display: none;
+}
+
+/* Full-width domain search band (homepage hero): search form + TLD price pills. */
+.zh-hero--search-band {
+  /* Less space above the search bar: the band sits right under the header. */
+  padding-top: clamp(20px, 2.5vw, 32px);
+}
+
+.zh-hero__search-band {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 12px;
+  margin-bottom: clamp(28px, 4vw, 44px);
+}
+
+.zh-hero__search-band-form {
+  flex: 1 1 420px;
+  min-width: 0;
+}
+
+.zh-hero__search-band-form .zh-domain-search {
+  height: 100%;
+}
+
+.zh-hero__tld-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.zh-hero__tld-pills li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 18px;
+  border-radius: var(--zh-radius);
+  background: #fff;
+  box-shadow: var(--zh-shadow-sm);
+}
+
+.zh-hero__tld-pills strong {
+  color: var(--zh-blue);
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.zh-hero__tld-pills span {
+  display: flex;
+  flex-direction: column;
+  color: var(--zh-ink);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.zh-hero__tld-pills small {
+  color: var(--zh-muted);
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.zh-hero__tld-pills s {
+  color: var(--zh-muted);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* ---------- Hero promo strip (.com discount + copyable code) ---------- */
+.zh-promo-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin: 0 0 clamp(28px, 4vw, 44px);
+  padding: 12px 18px;
+  border-radius: var(--zh-radius);
+  background: #fff;
+  box-shadow: var(--zh-shadow-sm);
+  color: var(--zh-ink);
+  font-size: 15px;
+}
+
+.zh-promo-strip s {
+  color: var(--zh-muted);
+}
+
+.zh-promo-strip strong {
+  color: var(--zh-blue);
+}
+
+.zh-promo-code {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border: 1px dashed var(--zh-blue);
+  border-radius: var(--zh-radius-sm);
+  background: var(--zh-sky);
+  color: var(--zh-blue);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.zh-promo-code code {
+  font-family: inherit;
+  letter-spacing: 0.04em;
+}
+
+.zh-promo-code:hover {
+  background: var(--zh-sky-strong);
 }
 
 .zh-hero__chips {
@@ -212,31 +445,31 @@
   border: 1px solid var(--zh-border);
   border-radius: var(--zh-radius-pill);
   background: #fff;
-  color: var(--zh-deep);
+  color: var(--zh-navy);
   font-size: 12px;
   font-weight: 600;
 }
 
 .zh-hero__chips svg {
-  color: var(--zh-green);
+  color: var(--zh-blue);
 }
 
 .zh-hero--dark .zh-hero__chips span {
   border-color: rgba(255, 255, 255, 0.16);
   background: transparent;
-  color: #d7e8db;
+  color: #d7e0f5;
 }
 
 .zh-hero--dark .zh-hero__chips svg {
-  color: #7fe08c;
+  color: #4dd0e1;
 }
 
 /* ---------- Page hero (about) ---------- */
 .zh-page-hero {
   padding-block: clamp(40px, 6vw, 72px);
   background:
-    radial-gradient(700px 320px at 85% 20%, rgba(42, 134, 46, 0.12), transparent 65%),
-    var(--zh-mint);
+    radial-gradient(700px 320px at 85% 20%, rgba(0, 51, 198, 0.12), transparent 65%),
+    var(--zh-sky);
   border-bottom: 1px solid var(--zh-border);
 }
 
@@ -249,6 +482,91 @@
   margin-top: var(--zh-space-4);
   color: var(--zh-muted);
   font-size: var(--zh-fs-lg);
+}
+
+/* ---------- 404 page ---------- */
+.zh-notfound {
+  text-align: center;
+}
+
+.zh-notfound__code {
+  margin-top: var(--zh-space-4);
+  font-size: clamp(6rem, 20vw, 11rem);
+  font-weight: 800;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  color: #fff;
+}
+
+.zh-notfound__code span {
+  color: #4dd0e1;
+}
+
+.zh-notfound h1 {
+  margin-top: var(--zh-space-4);
+}
+
+.zh-notfound .zh-hero__sub {
+  margin-inline: auto;
+}
+
+.zh-notfound .zh-hero__actions {
+  justify-content: center;
+}
+
+.zh-notfound__search {
+  max-width: 720px;
+  margin: 0 auto var(--zh-space-8);
+  text-align: center;
+}
+
+.zh-notfound__search h3 {
+  font-size: var(--zh-fs-xl);
+}
+
+.zh-notfound__search p {
+  margin-top: var(--zh-space-2);
+  color: var(--zh-muted);
+}
+
+.zh-notfound__search .zh-domain-search {
+  margin-top: var(--zh-space-4);
+}
+
+.zh-notfound__links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--zh-space-4);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  text-align: start;
+}
+
+.zh-notfound__links a {
+  display: block;
+  padding: var(--zh-space-4) var(--zh-space-5);
+  background: #fff;
+  border: 1px solid var(--zh-border);
+  border-radius: var(--zh-radius-lg);
+  color: var(--zh-ink);
+  text-decoration: none;
+}
+
+.zh-notfound__links a:hover {
+  border-color: var(--zh-blue);
+}
+
+.zh-notfound__links strong {
+  display: block;
+  color: var(--zh-blue);
+}
+
+.zh-notfound__links span {
+  display: block;
+  margin-top: 2px;
+  font-size: var(--zh-fs-sm);
+  color: var(--zh-muted);
 }
 
 /* ---------- Trust strip ---------- */
@@ -275,7 +593,7 @@
 
 .zh-trust__item svg {
   flex-shrink: 0;
-  color: var(--zh-green);
+  color: var(--zh-blue);
 }
 
 .zh-trust__item span {
@@ -309,7 +627,7 @@
 
 .zh-hosting-card:hover {
   transform: translateY(-4px);
-  border-color: #cfe2d3;
+  border-color: #d3ddf2;
   box-shadow: var(--zh-shadow-md);
 }
 
@@ -337,7 +655,7 @@
   gap: 6px;
   margin-top: auto;
   padding-top: var(--zh-space-4);
-  color: var(--zh-green-dark);
+  color: var(--zh-blue-dark);
   font-size: 13px;
   font-weight: 700;
 }
@@ -348,6 +666,201 @@
 
 .zh-hosting-card__link svg {
   transition: transform var(--zh-transition);
+}
+
+/* ---------- Black Friday deal grid ---------- */
+.zh-deal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--zh-space-4);
+}
+
+.zh-deal-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: var(--zh-space-5);
+  border: 1px solid var(--zh-border);
+  border-radius: var(--zh-radius);
+  background: #fff;
+  box-shadow: var(--zh-shadow-sm);
+  transition:
+    transform var(--zh-transition),
+    box-shadow var(--zh-transition),
+    border-color var(--zh-transition);
+}
+
+.zh-deal-card:hover {
+  transform: translateY(-4px);
+  border-color: #d3ddf2;
+  box-shadow: var(--zh-shadow-md);
+}
+
+.zh-deal-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: var(--zh-space-4);
+}
+
+.zh-deal-card__badge {
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #ff4646;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+.zh-deal-card h3 {
+  font-size: var(--zh-fs-lg);
+}
+
+.zh-deal-card p {
+  margin-top: 6px;
+  color: var(--zh-muted);
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+
+.zh-deal-card__price {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  margin-top: var(--zh-space-4);
+}
+
+.zh-deal-card__price strong {
+  color: var(--zh-navy);
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.zh-deal-card__price s {
+  color: #8a94a6;
+}
+
+.zh-deal-card__price span {
+  color: var(--zh-muted);
+  font-size: var(--zh-fs-sm);
+}
+
+.zh-deal-card__features {
+  display: grid;
+  gap: 8px;
+  margin-top: var(--zh-space-4);
+  padding: 0;
+  list-style: none;
+  color: var(--zh-muted);
+  font-size: 13.5px;
+}
+
+.zh-deal-card__features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.zh-deal-card__features svg {
+  flex: none;
+  margin-top: 2px;
+  color: #2a862e;
+}
+
+.zh-deal-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: var(--zh-space-4);
+  color: var(--zh-blue-dark);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.zh-deal-card:hover .zh-deal-card__link {
+  gap: 9px;
+}
+
+.zh-deal-card__link svg {
+  transition: transform var(--zh-transition);
+}
+
+/* Dark deal cards on black sections (Black Friday page, Hostinger style):
+   near-black cards #101011, featured card lighter #2F2F33, white prices,
+   grey struck prices #9D9EA4, green ticks #009E5B. */
+.zh-section--black .zh-deal-card {
+  background: #101011;
+  border-color: #1c1c1d;
+  border-radius: 24px;
+  box-shadow: none;
+}
+
+.zh-section--black .zh-deal-card:hover {
+  border-color: #333;
+  box-shadow: none;
+}
+
+.zh-section--black .zh-deal-card--featured {
+  background: #2f2f33;
+  border-color: #3a3a3e;
+}
+
+.zh-section--black .zh-deal-card h3 {
+  color: #fff;
+}
+
+.zh-section--black .zh-deal-card p {
+  color: #c9ccd4;
+}
+
+.zh-section--black .zh-deal-card__price strong {
+  color: #fff;
+}
+
+.zh-section--black .zh-deal-card__price s,
+.zh-section--black .zh-deal-card__price span {
+  color: #9d9ea4;
+}
+
+.zh-section--black .zh-deal-card__features {
+  color: #c9ccd4;
+}
+
+.zh-section--black .zh-deal-card__features svg {
+  color: #009e5b;
+}
+
+.zh-section--black .zh-deal-card__link {
+  color: #fff;
+}
+
+.zh-section--black .zh-deal-card .zh-icon-tile {
+  background: #2f2f33;
+  color: #fff;
+}
+
+/* Black Friday page CTA band: black with a violet glow (Hostinger final
+   banner style) instead of the navy band. */
+.zh-bf-page .zh-cta-band {
+  background:
+    radial-gradient(700px 320px at 92% 100%, rgba(103, 61, 230, 0.5), transparent 62%),
+    #000;
+}
+
+.zh-bf-page .zh-cta-band p {
+  color: #c9ccd4;
+}
+
+.zh-bf-page .zh-cta-band .zh-btn--ghost {
+  background: transparent;
+  border-color: #fff;
+  color: #fff;
 }
 
 /* ---------- Split feature ---------- */
@@ -388,7 +901,7 @@
 .zh-checklist svg {
   margin-top: 2px;
   flex-shrink: 0;
-  color: var(--zh-green);
+  color: var(--zh-blue);
 }
 
 .zh-checklist strong {
@@ -416,7 +929,7 @@
 }
 
 .zh-feature:hover {
-  border-color: #cfe2d3;
+  border-color: #d3ddf2;
   box-shadow: var(--zh-shadow-sm);
 }
 
@@ -465,7 +978,7 @@
 .zh-stat span {
   display: block;
   margin-top: 6px;
-  color: #b9d3be;
+  color: #b9c4e8;
   font-size: var(--zh-fs-sm);
 }
 
@@ -542,9 +1055,9 @@
   padding: clamp(28px, 4vw, 48px);
   border-radius: var(--zh-radius-lg);
   background:
-    radial-gradient(600px 300px at 90% 10%, rgba(126, 224, 140, 0.24), transparent 60%),
-    linear-gradient(135deg, var(--zh-deep) 0%, #072c0e 100%);
-  color: #d7e8db;
+    radial-gradient(600px 300px at 90% 10%, rgba(77, 208, 225, 0.24), transparent 60%),
+    linear-gradient(135deg, var(--zh-navy) 0%, #050d29 100%);
+  color: #d7e0f5;
   box-shadow: var(--zh-shadow-md);
 }
 
@@ -557,7 +1070,7 @@
 .zh-cta-band p {
   max-width: 620px;
   margin-top: 8px;
-  color: #b9d3be;
+  color: #b9c4e8;
 }
 
 .zh-cta-band__actions {
@@ -611,7 +1124,7 @@
 .zh-about-contact svg {
   margin-top: 3px;
   flex-shrink: 0;
-  color: var(--zh-green);
+  color: var(--zh-blue);
 }
 
 /* ---------- Responsive ---------- */
@@ -637,6 +1150,7 @@
   }
 
   .zh-hosting-grid,
+  .zh-deal-grid,
   .zh-feature-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -658,6 +1172,7 @@
 
 @media (max-width: 640px) {
   .zh-hosting-grid,
+  .zh-deal-grid,
   .zh-feature-grid,
   .zh-support__cards,
   .zh-about-grid,
@@ -713,8 +1228,8 @@
 }
 
 .zh-compare thead th {
-  background: var(--zh-mint);
-  color: var(--zh-deep);
+  background: var(--zh-sky);
+  color: var(--zh-navy);
   font-size: var(--zh-fs-base);
   font-weight: 700;
   white-space: nowrap;
@@ -730,7 +1245,7 @@
 }
 
 .zh-compare tbody tr:nth-child(even) {
-  background: #fbfdfb;
+  background: #fbfcff;
 }
 
 .zh-compare tbody tr:last-child th,
@@ -743,7 +1258,7 @@
   margin-left: 8px;
   padding: 2px 9px;
   border-radius: var(--zh-radius-pill);
-  background: var(--zh-green);
+  background: var(--zh-blue);
   color: #fff;
   font-size: 10px;
   font-weight: 700;
@@ -771,7 +1286,7 @@
 .zh-step__number {
   display: block;
   margin-bottom: var(--zh-space-3);
-  color: var(--zh-green);
+  color: var(--zh-blue);
   font-size: var(--zh-fs-xs);
   font-weight: 800;
   letter-spacing: 0.12em;
@@ -822,7 +1337,7 @@
 }
 
 .zh-specs__row:nth-child(even) {
-  background: #fbfdfb;
+  background: #fbfcff;
 }
 
 .zh-specs dt {
@@ -911,14 +1426,14 @@
 }
 
 .zh-tlds thead th {
-  background: var(--zh-mint);
-  color: var(--zh-deep);
+  background: var(--zh-sky);
+  color: var(--zh-navy);
   font-size: var(--zh-fs-base);
   font-weight: 700;
 }
 
 .zh-tlds tbody th {
-  color: var(--zh-deep);
+  color: var(--zh-navy);
   font-size: var(--zh-fs-lg);
   font-weight: 700;
 }
@@ -1029,7 +1544,7 @@
 }
 
 .zh-bulk__form textarea:focus-visible {
-  outline: 2px solid var(--zh-green);
+  outline: 2px solid var(--zh-blue);
   outline-offset: 1px;
 }
 
@@ -1042,7 +1557,7 @@
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  color: var(--zh-green-dark);
+  color: var(--zh-blue-dark);
 }
 
 .zh-bulk__file input {
@@ -1064,13 +1579,13 @@
 }
 
 .zh-bulk__upload {
-  color: var(--zh-green-dark);
+  color: var(--zh-blue-dark);
   font-size: var(--zh-fs-sm);
 }
 
 .zh-bulk__notes {
   padding: var(--zh-space-5);
-  background: var(--zh-mint);
+  background: var(--zh-sky);
   border: 1px solid var(--zh-border);
   border-radius: var(--zh-radius-lg);
 }

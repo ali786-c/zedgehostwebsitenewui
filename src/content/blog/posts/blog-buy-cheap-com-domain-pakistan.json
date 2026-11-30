@@ -79,8 +79,8 @@
   "dateISO": "2026-11-11",
   "readTime": "6 min read",
   "hero": {
-    "src": "/assets/img/blog-hosting.webp",
-    "alt": "ZedgeHost hosting servers"
+    "src": "/assets/img/blog-domain.webp",
+    "alt": "Person typing on a laptop in a home office"
   },
   "answer": [
     {
@@ -253,7 +253,7 @@
             "href": "wordpress-hosting.html"
           },
           {
-            "text": " both include a free SSL certificate, free cPanel, daily backups and free migration — for a full breakdown of what hosting costs, see "
+            "text": " both include a free SSL certificate, free cPanel, weekly backups and free migration — for a full breakdown of what hosting costs, see "
           },
           {
             "text": "how much web hosting costs in Pakistan",
@@ -366,7 +366,7 @@
           "href": "wordpress-hosting.html"
         },
         {
-          "text": " suits blogs and WordPress sites, both with a free SSL certificate, free cPanel, daily backups, free website migration and 24/7 support, plus a 30-day money-back guarantee. If you already have a website somewhere else, the free migration moves it without you rebuilding it."
+          "text": " suits blogs and WordPress sites, both with a free SSL certificate, free cPanel, weekly backups, free website migration and 24/7 support, plus a 30-day money-back guarantee. If you already have a website somewhere else, the free migration moves it without you rebuilding it."
         }
       ]
     }

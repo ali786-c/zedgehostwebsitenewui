@@ -1,18 +1,16 @@
 import { useCurrency } from '../../app/currency';
 import type { Plan } from '../../content/types';
-import { formatPrice, monthlyEquivalent } from '../../lib/format';
+import { formatPrice } from '../../lib/format';
 import { Badge } from '../ui/Badge';
 import { Button } from '../ui/Button';
 import { Icon } from '../ui/Icon';
 
-/** Cards always quote a per-month price; yearly plans are shown as their monthly share. */
-function monthlyAmount(plan: Plan): number {
-  return plan.billing === 'yearly' ? monthlyEquivalent(plan.price) : plan.price;
-}
-
+/** Cards quote the plan's own billing period: yearly plans show the yearly price, monthly plans the monthly price, one-time plans show no period. */
 function PlanCard({ plan }: { plan: Plan }) {
   const { currency } = useCurrency();
-  const amount = monthlyAmount(plan);
+  const amount = plan.price;
+  const period =
+    plan.billing === 'yearly' ? 'year' : plan.billing === 'monthly' ? 'month' : null;
   const note = plan.note.replace('{price}', formatPrice(plan.price, currency));
 
   return (
@@ -22,12 +20,26 @@ function PlanCard({ plan }: { plan: Plan }) {
           <h3>{plan.name}</h3>
           <p>{plan.tagline}</p>
         </div>
-        {plan.badge && <Badge tone={plan.popular ? 'light' : 'green'}>{plan.badge}</Badge>}
+        {plan.badge && <Badge tone={plan.popular ? 'light' : 'blue'}>{plan.badge}</Badge>}
       </div>
 
       <p className="zh-plan__price">
-        {formatPrice(amount, currency)}
-        <span>/ month</span>
+        {plan.wasPrice !== undefined && (
+          <s className="zh-plan__was">{formatPrice(plan.wasPrice, currency)}</s>
+        )}
+        {plan.priceLabel !== undefined ? (
+          <span className="zh-plan__current">{plan.priceLabel}</span>
+        ) : (
+          <>
+            {plan.pricePrefix !== undefined && (
+              <span className="zh-plan__prefix">{plan.pricePrefix}</span>
+            )}
+            <span className="zh-plan__current">
+              {formatPrice(amount, currency)}
+              {period !== null && <span>/ {period}</span>}
+            </span>
+          </>
+        )}
       </p>
       <p className="zh-plan__note">{note}</p>
 
@@ -39,8 +51,17 @@ function PlanCard({ plan }: { plan: Plan }) {
 
       <ul className="zh-plan__specs">
         {plan.specs.map((spec) => (
-          <li key={`${spec.value}-${spec.label}`}>
-            <Icon name="check" size={15} />
+          <li
+            key={`${spec.value}-${spec.label}`}
+            className={
+              spec.highlight
+                ? 'zh-plan__spec--highlight'
+                : spec.included === false
+                  ? 'zh-plan__spec--excluded'
+                  : undefined
+            }
+          >
+            <Icon name={spec.included === false ? 'close' : 'check'} size={15} />
             <span>
               <strong>{spec.value}</strong> {spec.label}
             </span>
@@ -72,15 +93,30 @@ interface PlanGridProps {
 
 export function PlanGrid({ plans, note }: PlanGridProps) {
   if (plans.length === 0) return null;
+  const allYearly = plans.every((plan) => plan.billing === 'yearly');
+  const allMonthly = plans.every((plan) => plan.billing === 'monthly');
+  const allOneTime = plans.every((plan) => plan.billing === 'one-time');
+  const periodLabel = allYearly
+    ? 'All prices per year'
+    : allMonthly
+      ? 'All prices per month'
+      : allOneTime
+        ? 'One-time prices'
+        : 'Prices as billed';
 
   return (
     <div>
-      <div className="zh-plans__toolbar">
-        <p className="zh-plans__period">All prices per month</p>
+      <div
+        className={`zh-plans__toolbar${plans.length === 3 ? ' zh-plans__toolbar--3' : ''}`}
+      >
+        <p className="zh-plans__period">{periodLabel}</p>
         {note && <p className="zh-plans__note">{note}</p>}
       </div>
 
-      <div className="zh-plans__grid" data-reveal-group>
+      <div
+        className={`zh-plans__grid${plans.length === 3 ? ' zh-plans__grid--3' : ''}`}
+        data-reveal-group
+      >
         {plans.map((plan) => (
           <PlanCard key={plan.name} plan={plan} />
         ))}

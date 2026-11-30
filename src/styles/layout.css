@@ -1,7 +1,7 @@
 /* ---------- Top bar ---------- */
 .zh-topbar {
-  background: var(--zh-deep);
-  color: #d9e8dc;
+  background: var(--zh-navy);
+  color: #d9e2f5;
   font-size: var(--zh-fs-xs);
 }
 
@@ -18,35 +18,62 @@
   display: flex;
   align-items: center;
   gap: 8px;
+  flex: 1;
   min-width: 0;
-  color: #d9e8dc;
+  color: #d9e2f5;
 }
 
-.zh-topbar__offer-text,
-.zh-topbar__offer-short {
+/* News-style ticker above the header: the 11.11 sale message scrolls
+   right to left, like a TV news strip. The track holds two identical
+   halves, so the -50% loop restarts seamlessly. */
+.zh-ticker {
+  flex: 1;
+  min-width: 0;
   overflow: hidden;
-  text-overflow: ellipsis;
+  /* Soft fade at both edges so the text slides in and out instead of
+     clipping hard against the edge. */
+  mask-image: linear-gradient(to right, transparent, #000 24px, #000 calc(100% - 24px), transparent);
+}
+
+.zh-ticker__track {
+  display: inline-flex;
+  white-space: nowrap;
+  animation: zh-ticker-scroll 28s linear infinite;
+  will-change: transform;
+}
+
+.zh-ticker:hover .zh-ticker__track {
+  animation-play-state: paused;
+}
+
+.zh-ticker__half {
+  display: inline-flex;
   white-space: nowrap;
 }
 
-.zh-topbar__offer a {
-  flex-shrink: 0;
+.zh-ticker__item {
+  padding-right: 48px;
 }
 
-.zh-topbar__offer strong {
-  color: #fff;
-  font-weight: 700;
+.zh-ticker__item strong {
+  color: #ffa726;
+  font-weight: 800;
+  letter-spacing: 0.04em;
 }
 
-.zh-topbar__offer-short {
-  display: none;
+@keyframes zh-ticker-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
 }
 
-.zh-topbar__offer a {
-  color: #a7e0b0;
-  font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 3px;
+@media (prefers-reduced-motion: reduce) {
+  .zh-ticker__track {
+    animation: none;
+  }
 }
 
 .zh-topbar__links {
@@ -54,15 +81,6 @@
   align-items: center;
   flex-shrink: 0;
   gap: var(--zh-space-4);
-}
-
-.zh-topbar__links a {
-  color: #d9e8dc;
-  font-weight: 500;
-}
-
-.zh-topbar__links a:hover {
-  color: #fff;
 }
 
 .zh-currency {
@@ -77,7 +95,7 @@
 .zh-currency button {
   padding: 2px 9px;
   border-radius: var(--zh-radius-pill);
-  color: #d9e8dc;
+  color: #d9e2f5;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -85,7 +103,7 @@
 
 .zh-currency button[aria-pressed='true'] {
   background: #fff;
-  color: var(--zh-deep);
+  color: var(--zh-navy);
 }
 
 /* ---------- Header ---------- */
@@ -144,8 +162,8 @@
 .zh-nav__link:hover,
 .zh-nav__toggle:hover,
 .zh-nav__link[aria-current='page'] {
-  background: var(--zh-mint);
-  color: var(--zh-green-dark);
+  background: var(--zh-sky);
+  color: var(--zh-blue-dark);
 }
 
 .zh-nav__toggle svg {
@@ -153,8 +171,8 @@
 }
 
 .zh-nav__item--open > .zh-nav__toggle {
-  background: var(--zh-mint);
-  color: var(--zh-green-dark);
+  background: var(--zh-sky);
+  color: var(--zh-blue-dark);
 }
 
 .zh-nav__item--open > .zh-nav__toggle svg {
@@ -226,8 +244,8 @@
   height: 38px;
   flex-shrink: 0;
   border-radius: 10px;
-  background: var(--zh-mint);
-  color: var(--zh-green-dark);
+  background: var(--zh-sky);
+  color: var(--zh-blue-dark);
 }
 
 .zh-mega__link strong {
@@ -251,12 +269,12 @@
   justify-content: space-between;
   padding: var(--zh-space-5);
   border-radius: var(--zh-radius);
-  background: linear-gradient(150deg, var(--zh-mint) 0%, #f4fbf5 100%);
+  background: linear-gradient(150deg, var(--zh-sky) 0%, #f4f7ff 100%);
 }
 
 .zh-mega__promo strong {
   display: block;
-  color: var(--zh-deep);
+  color: var(--zh-navy);
   font-size: var(--zh-fs-lg);
   line-height: 1.3;
 }
@@ -285,7 +303,7 @@
 }
 
 .zh-header__phone svg {
-  color: var(--zh-green);
+  color: var(--zh-blue);
 }
 
 .zh-burger {
@@ -296,7 +314,7 @@
   height: 44px;
   border: 1px solid var(--zh-border);
   border-radius: var(--zh-radius-sm);
-  color: var(--zh-deep);
+  color: var(--zh-navy);
 }
 
 /* ---------- Mobile navigation ---------- */
@@ -306,7 +324,7 @@
   z-index: 120;
   display: flex;
   justify-content: flex-end;
-  background: rgba(6, 25, 10, 0.55);
+  background: rgba(5, 13, 41, 0.55);
   backdrop-filter: blur(3px);
   animation: zh-fade-in 180ms ease-out;
 }
@@ -370,7 +388,7 @@
   justify-content: space-between;
   width: 100%;
   padding: 15px 4px;
-  color: var(--zh-deep);
+  color: var(--zh-navy);
   font-size: 16px;
   font-weight: 700;
   text-align: left;
@@ -426,14 +444,14 @@
 
 .zh-mobile__link:hover {
   background: var(--zh-bg);
-  color: var(--zh-deep);
+  color: var(--zh-navy);
 }
 
 .zh-mobile__link--all {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  color: var(--zh-green-dark);
+  color: var(--zh-blue-dark);
   font-weight: 700;
 }
 
@@ -468,14 +486,14 @@
 }
 
 .zh-breadcrumbs a:hover {
-  color: var(--zh-green-dark);
+  color: var(--zh-blue-dark);
 }
 
 /* ---------- Footer ---------- */
 .zh-footer {
   padding-bottom: var(--zh-space-6);
-  background: var(--zh-deep);
-  color: #c4d8c9;
+  background: var(--zh-navy);
+  color: #c4cfe8;
 }
 
 .zh-footer__cta {
@@ -486,7 +504,7 @@
   gap: var(--zh-space-5);
   padding: clamp(28px, 4vw, 44px);
   border-radius: var(--zh-radius-lg);
-  background: linear-gradient(120deg, var(--zh-green) 0%, #1f6b24 100%);
+  background: linear-gradient(120deg, var(--zh-blue) 0%, #002694 100%);
   color: #fff;
   box-shadow: var(--zh-shadow-md);
 }
@@ -535,13 +553,13 @@
   display: flex;
   align-items: flex-start;
   gap: 9px;
-  color: #c4d8c9;
+  color: #c4cfe8;
 }
 
 .zh-footer__contact svg {
   margin-top: 3px;
   flex-shrink: 0;
-  color: #8fd29a;
+  color: #4dd0e1;
 }
 
 .zh-footer h3 {
@@ -560,7 +578,7 @@
 }
 
 .zh-footer__links a {
-  color: #c4d8c9;
+  color: #c4cfe8;
 }
 
 .zh-footer__links a:hover {
@@ -572,11 +590,13 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
+  /* Lift the payment marks clear of the divider line below. */
+  margin-bottom: var(--zh-space-4);
 }
 
 .zh-footer__payments-label {
   margin-right: var(--zh-space-2);
-  color: #dbe9de;
+  color: #dbe2f2;
   font-size: 12px;
   font-weight: 600;
 }
@@ -608,7 +628,7 @@
 }
 
 .zh-footer__legal a {
-  color: #c4d8c9;
+  color: #c4cfe8;
 }
 
 .zh-footer__legal a:hover {
@@ -627,15 +647,15 @@
   padding: 10px 16px 10px 12px;
   border-radius: var(--zh-radius-pill);
   background: #25d366;
-  color: #073b1a;
+  color: #08143b;
   font-size: var(--zh-fs-sm);
   font-weight: 700;
-  box-shadow: 0 8px 24px rgba(11, 61, 20, 0.28);
+  box-shadow: 0 8px 24px rgba(8, 20, 59, 0.28);
   transition: transform var(--zh-transition);
 }
 
 .zh-whatsapp:hover {
-  color: #073b1a;
+  color: #08143b;
   transform: translateY(-2px);
 }
 
@@ -707,22 +727,6 @@
   .zh-topbar__offer {
     gap: 6px;
     font-size: 11px;
-  }
-
-  .zh-topbar__offer-short {
-    white-space: nowrap;
-  }
-
-  .zh-topbar__offer-text {
-    display: none;
-  }
-
-  .zh-topbar__offer-short {
-    display: inline;
-  }
-
-  .zh-topbar__links > a {
-    display: none;
   }
 
   .zh-header__actions .zh-btn {

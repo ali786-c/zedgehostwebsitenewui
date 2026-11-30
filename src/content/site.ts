@@ -152,6 +152,7 @@ export const footerColumns: FooterColumn[] = [
     title: 'Company',
     links: [
       { label: 'About us', href: 'about-us.html' },
+      { label: 'Website Development', href: 'website-development.html' },
       { label: 'Blog', href: 'blog.html' },
       { label: 'How It Works', href: 'how-it-works.html' },
       { label: 'Contact us', href: site.contact },
