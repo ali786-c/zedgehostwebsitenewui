@@ -25,6 +25,7 @@ import hostingSialkot from './posts/blog-cheap-web-hosting-sialkot.json';
 import hostingCost from './posts/blog-web-hosting-cost-pakistan.json';
 import hostingCost2027 from './posts/blog-web-hosting-cost-pakistan-2027.json';
 import startResellerBusiness from './posts/blog-start-reseller-hosting-business-pakistan-2027.json';
+import startOnlineStore from './posts/blog-start-online-store-pakistan-2027.json';
 import listingJson from './listing.json';
 
 interface RawPost {
@@ -115,6 +116,7 @@ const rawPosts: RawPost[] = [
   businessNeedsSsl,
   hostingCost2027,
   startResellerBusiness,
+  startOnlineStore,
 ] as unknown as RawPost[];
 
 /** Newest first, matching the legacy listing order. */
