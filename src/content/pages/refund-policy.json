@@ -99,7 +99,7 @@
       "kind": "paragraph",
       "content": [
         {
-          "text": "If you cancel your account within the first 30 days of purchase, you will receive a full refund of the hosting fees."
+          "text": "If you cancel your account within the first 30 days of purchase, you will receive a full refund of the hosting fees. This guarantee applies only to products purchased at the regular price. Products bought at a promotional or discounted price are not eligible for a refund."
         }
       ]
     },
@@ -145,6 +145,11 @@
         [
           {
             "text": "Setup fees, custom software installation fees, or premium support services."
+          }
+        ],
+        [
+          {
+            "text": "Promotional products — any service purchased at a promotional, discounted, or sale price (for example, Black Friday or 11.11 offers)."
           }
         ]
       ]
