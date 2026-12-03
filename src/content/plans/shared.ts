@@ -17,7 +17,6 @@ const sharedSpecs = (
   { value: '2', label: 'FTP Accounts' },
   { value: 'Free', label: 'SSL Certificate' },
   { value: '24/7', label: 'Dedicated Support' },
-  { value: 'AI', label: 'Website Builder' },
   { value: '1-Click', label: 'WordPress Install' },
   { value: 'Multi-Language', label: 'Python, Node.js, PHP' },
 ];
@@ -105,7 +104,6 @@ export const sharedHostingPlans: Plan[] = [
         { value: 'Unlimited', label: 'FTP Accounts' },
         { value: 'Free', label: 'SSL Certificate' },
         { value: '24/7 Priority', label: 'VIP Support' },
-        { value: 'AI', label: 'Website Builder' },
         { value: '1-Click', label: 'WordPress Install' },
         { value: 'Multi-Language', label: 'Python, Node.js, PHP' },
       ],

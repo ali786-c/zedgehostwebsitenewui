@@ -21,6 +21,14 @@
   "subtitle": "Practical guides about web hosting in Pakistan — written to answer the questions people actually search for, with real prices and no jargon. New guides are added regularly.",
   "cards": [
     {
+      "href": "blog-set-up-business-email-own-domain-pakistan-2027.html",
+      "category": "Hosting Guides",
+      "title": "How to Set Up Business Email with Your Own Domain in Pakistan (2027): cPanel Setup, Costs & Deliverability",
+      "description": "Set up business email with your own domain in Pakistan in 2027: create mailboxes in cPanel, connect your phone and Outlook, and fix SPF, DKIM and DMARC. Email included from Rs 1,499 per year at ZedgeHost.",
+      "meta": "2 December 2026 · 8 min read",
+      "ctaLabel": "Read the guide"
+    },
+    {
       "href": "blog-start-online-store-pakistan-2027.html",
       "category": "Hosting Guides",
       "title": "How to Start an Online Store in Pakistan (2027): WooCommerce, Payments & Hosting Costs",

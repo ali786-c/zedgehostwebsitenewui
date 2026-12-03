@@ -41,11 +41,6 @@ const performanceStrip: Feature[] = [
 
 const builderFeatures: Feature[] = [
   {
-    icon: 'sparkles',
-    title: 'Intelligent Builder',
-    text: 'Our builder picks the ideal layout, adds images, and provides pre-made content which you can easily customize.',
-  },
-  {
     icon: 'layers',
     title: 'Mobile Responsive',
     text: 'We build websites that are fully optimized for both desktop and mobile screens.',
@@ -158,7 +153,7 @@ export const builderPage: ProductPageData = {
         items: [
           {
             title: 'Answer a Few Questions',
-            text: 'As we onboard you, we’ll ask you to answer a few questions so our AI-powered builder can accurately guide you in every step of creating the perfect website for you.',
+            text: 'As we onboard you, we’ll ask you to answer a few questions so our builder can accurately guide you in every step of creating the perfect website for you.',
           },
           {
             title: 'Customize Your Website',
