@@ -21,6 +21,14 @@
   "subtitle": "Practical guides about web hosting in Pakistan — written to answer the questions people actually search for, with real prices and no jargon. New guides are added regularly.",
   "cards": [
     {
+      "href": "blog-speed-up-wordpress-website-pakistan-2027.html",
+      "category": "Hosting Guides",
+      "title": "How to Speed Up a WordPress Website in Pakistan (2027): 8 Practical Fixes That Work",
+      "description": "Speed up your WordPress website in Pakistan in 2027: measure with PageSpeed Insights, turn on LiteSpeed caching, compress images and fix the 8 issues that slow most sites. Hosting from Rs 1,499 per year at ZedgeHost.",
+      "meta": "5 December 2026 \u00b7 8 min read",
+      "ctaLabel": "Read the guide"
+    },
+    {
       "href": "blog-set-up-business-email-own-domain-pakistan-2027.html",
       "category": "Hosting Guides",
       "title": "How to Set Up Business Email with Your Own Domain in Pakistan (2027): cPanel Setup, Costs & Deliverability",
