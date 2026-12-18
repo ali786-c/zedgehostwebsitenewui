@@ -13,7 +13,7 @@ function TickerHalf({ hidden }: { hidden?: boolean }) {
     <span className="zh-ticker__half" aria-hidden={hidden || undefined}>
       {[0, 1, 2].map((index) => (
         <span key={index} className="zh-ticker__item">
-          <strong>BLACK FRIDAY</strong> — Unlimited Hosting with FREE .com Domain — Rs 4,999/year — 50% OFF
+          <strong>END YEAR SALE</strong> — Unlimited Hosting with FREE .com Domain — Rs 4,999/year
         </span>
       ))}
     </span>

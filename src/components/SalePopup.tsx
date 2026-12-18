@@ -4,7 +4,7 @@ import { Button } from './ui/Button';
 const BUSINESS_PLAN_URL = 'https://my.zedgehost.com/index.php?rp=/store/web-hosting/business';
 
 /**
- * 11.11 sale popup. Shows on every page load, shortly after the page opens,
+ * End Year sale popup. Shows on every page load, shortly after the page opens,
  * and never renders during prerendering.
  */
 export function SalePopup() {
@@ -27,7 +27,7 @@ export function SalePopup() {
   if (!visible) return null;
 
   return (
-    <div className="zh-sale-popup" role="dialog" aria-modal="true" aria-label="11.11 sale">
+    <div className="zh-sale-popup" role="dialog" aria-modal="true" aria-label="End Year sale">
       <div className="zh-sale-popup__backdrop" onClick={() => setVisible(false)} aria-hidden="true" />
       <div className="zh-sale-popup__card">
         <button
@@ -42,7 +42,7 @@ export function SalePopup() {
           <img src="/assets/img/hero-home-v3.webp" alt="" width={900} height={600} />
         </div>
         <div className="zh-sale-popup__badges">
-          <span className="zh-sale-popup__badge">11.11 SALE</span>
+          <span className="zh-sale-popup__badge">END YEAR SALE</span>
           <span className="zh-sale-popup__badge zh-sale-popup__badge--off">40% OFF</span>
         </div>
         <h2 className="zh-sale-popup__title">Web Hosting with FREE .com Domain</h2>
