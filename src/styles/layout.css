@@ -562,6 +562,26 @@
   color: #4dd0e1;
 }
 
+.zh-footer__ntn {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+  margin-top: var(--zh-space-5);
+  font-size: var(--zh-fs-sm);
+  color: #c4cfe8;
+}
+
+.zh-footer__brand .zh-footer__ntn img {
+  height: 28px;
+  width: auto;
+  margin-bottom: 0;
+  padding: 5px 10px;
+  border-radius: 6px;
+  background: #fff;
+  object-fit: contain;
+  filter: none;
+}
+
 .zh-footer h3 {
   margin-bottom: var(--zh-space-4);
   color: #fff;

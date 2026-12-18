@@ -28,6 +28,7 @@ import startResellerBusiness from './posts/blog-start-reseller-hosting-business-
 import startOnlineStore from './posts/blog-start-online-store-pakistan-2027.json';
 import setupBusinessEmail from './posts/blog-set-up-business-email-own-domain-pakistan-2027.json';
 import speedUpWordpress from './posts/blog-speed-up-wordpress-website-pakistan-2027.json';
+import backUpWebsite from './posts/blog-back-up-website-pakistan-2027.json';
 import listingJson from './listing.json';
 
 interface RawPost {
@@ -121,6 +122,7 @@ const rawPosts: RawPost[] = [
   startOnlineStore,
   setupBusinessEmail,
   speedUpWordpress,
+  backUpWebsite,
 ] as unknown as RawPost[];
 
 /** Newest first, matching the legacy listing order. */

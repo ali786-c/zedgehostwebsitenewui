@@ -40,6 +40,15 @@ export function Footer() {
                 {site.address}
               </span>
             </div>
+            <div className="zh-footer__ntn">
+              <img
+                src="/assets/img/fbr-logo.png"
+                alt="Federal Board of Revenue (FBR) Pakistan"
+                width="532"
+                height="77"
+              />
+              <span>Registered with FBR &middot; NTN: E920106-0</span>
+            </div>
           </div>
 
           {footerColumns.map((column) => (
