@@ -563,16 +563,16 @@
 }
 
 .zh-footer__ntn {
-  display: grid;
+  display: flex;
+  align-items: center;
   gap: 8px;
-  justify-items: start;
-  margin-top: var(--zh-space-5);
+  margin-left: auto;
   font-size: var(--zh-fs-sm);
   color: #c4cfe8;
 }
 
-.zh-footer__brand .zh-footer__ntn img {
-  height: 28px;
+.zh-footer__ntn img {
+  height: 24px;
   width: auto;
   margin-bottom: 0;
   padding: 5px 10px;
