@@ -3,7 +3,7 @@ import { seo } from './seo';
 export const aboutSeo = seo.about;
 
 export const aboutIntro =
-  'We are committed to protecting your privacy and safeguarding your personal information. This Privacy Policy explains how we collect, use, store, and protect the data you provide while using our website, products, and services.';
+  'ZedgeHost is a Pakistani web hosting and domain provider helping businesses, startups, students and online stores get fast, reliable hosting at local prices. Our shared, WordPress, cloud and VPS hosting starts at Rs 1,499 per year with free SSL, free cPanel, weekly backups and 24/7 local support, and you can pay in PKR with Easypaisa, JazzCash, Raast or bank transfer. ZedgeHost is a registered business with the Federal Board of Revenue (FBR), NTN: E920106-0.';
 
 export const aboutSections: { title: string; paragraphs: string[] }[] = [
   {
@@ -21,7 +21,7 @@ export const aboutSections: { title: string; paragraphs: string[] }[] = [
   {
     title: 'What We Offer',
     paragraphs: [
-      'We provide a complete range of web services, including Shared Hosting, VPS Hosting, Cloud Hosting, Dedicated Servers, Domain Registration, SSL Certificates, Professional Email Hosting, and Website Security Solutions.',
+      'We provide a complete range of web services in Pakistan, including cheap shared web hosting from Rs 1,499 per year, WordPress hosting, cloud hosting, Linux VPS servers from Rs 1,699 per month, .com and .pk domain registration, free SSL certificates, professional business email, website development and website security solutions. Business and Enterprise hosting plans include a free .com domain for the first year.',
     ],
   },
   {
