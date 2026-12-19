@@ -21,6 +21,14 @@
   "subtitle": "Practical guides about web hosting in Pakistan — written to answer the questions people actually search for, with real prices and no jargon. New guides are added regularly.",
   "cards": [
     {
+      "href": "blog-secure-wordpress-website-pakistan-2027.html",
+      "category": "WordPress Guides",
+      "title": "How to Secure Your WordPress Website in Pakistan (2027): A Practical Checklist",
+      "description": "Secure your WordPress website in Pakistan in 2027: updates, strong logins, two-factor authentication, free SSL, backups and malware checks, step by step in cPanel. WordPress hosting with free SSL and weekly backups from Rs 1,499 per year at ZedgeHost.",
+      "meta": "19 December 2026 · 7 min read",
+      "ctaLabel": "Read the guide"
+    },
+    {
       "href": "blog-back-up-website-pakistan-2027.html",
       "category": "Hosting Guides",
       "title": "How to Back Up Your Website in Pakistan (2027): cPanel, WordPress & Restore Steps",
@@ -33,7 +41,7 @@
       "category": "Hosting Guides",
       "title": "How to Speed Up a WordPress Website in Pakistan (2027): 8 Practical Fixes That Work",
       "description": "Speed up your WordPress website in Pakistan in 2027: measure with PageSpeed Insights, turn on LiteSpeed caching, compress images and fix the 8 issues that slow most sites. Hosting from Rs 1,499 per year at ZedgeHost.",
-      "meta": "5 December 2026 \u00b7 8 min read",
+      "meta": "5 December 2026 · 8 min read",
       "ctaLabel": "Read the guide"
     },
     {
@@ -49,7 +57,7 @@
       "category": "Hosting Guides",
       "title": "How to Start an Online Store in Pakistan (2027): WooCommerce, Payments & Hosting Costs",
       "description": "Start an online store in Pakistan in 2027: pick a product, register a domain, host WordPress with the free WooCommerce plugin, and take payments with COD, bank transfer, JazzCash and Easypaisa. First year from Rs 3,999 at ZedgeHost.",
-      "meta": "1 December 2026 \u00b7 8 min read",
+      "meta": "1 December 2026 · 8 min read",
       "ctaLabel": "Read the guide"
     },
     {
