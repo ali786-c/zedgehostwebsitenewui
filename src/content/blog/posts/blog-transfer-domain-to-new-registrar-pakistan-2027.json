@@ -1,0 +1,353 @@
+{
+  "answer": [
+    {
+      "strong": true,
+      "text": "Short answer:"
+    },
+    {
+      "text": " to transfer your domain to a new registrar in Pakistan, unlock the domain at your current registrar, get the EPP code, start the transfer at the new registrar, approve the confirmation emails, and keep your DNS records unchanged until the transfer completes in 5 to 7 days. Your website and email keep working if you do not touch nameservers during the transfer. ZedgeHost hosting with free SSL, free cPanel and weekly backups starts from Rs 1,499 per year, payable with Easypaisa, JazzCash, Raast or bank transfer."
+    }
+  ],
+  "author": "ZedgeHost Team",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "What a domain transfer actually means"
+    },
+    {
+      "content": [
+        {
+          "text": "Transferring a domain means moving its registration from one registrar to another. Your domain name stays the same, your website files stay where they are, and your email keeps working. Only the company you pay for renewal and manage DNS with changes."
+        }
+      ],
+      "kind": "paragraph"
+    },
+    {
+      "content": [
+        {
+          "text": "People in Pakistan usually transfer for three reasons: renewal prices went up, support is slow or only in another time zone, or they want the domain and hosting in one account with local payment options like Easypaisa and JazzCash. Whatever your reason, the process is standard and safe if you follow the order below."
+        }
+      ],
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Before you start: four checks"
+    },
+    {
+      "items": [
+        [
+          {
+            "text": "Check the expiry date. Start the transfer at least two weeks before expiry so a delay cannot push the domain into expiration."
+          }
+        ],
+        [
+          {
+            "text": "Check the 60-day rule. A domain cannot transfer within 60 days of first registration or a previous transfer."
+          }
+        ],
+        [
+          {
+            "text": "Check the registrant email. Transfer approval emails go to the email on the domain record, so make sure you can open that inbox."
+          }
+        ],
+        [
+          {
+            "text": "Save your DNS records. Screenshot or export every record (A, CNAME, MX, TXT) before you touch anything. This is your safety net."
+          }
+        ]
+      ],
+      "kind": "list"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Step 1: Unlock the domain at your current registrar"
+    },
+    {
+      "content": [
+        {
+          "text": "Log in to your current registrar, open the domain settings, and turn off the transfer lock, sometimes called registrar lock or domain lock. While you are there, turn off WHOIS privacy for the transfer period if approval emails are being hidden, and confirm the registrant email is one you control."
+        }
+      ],
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Step 2: Get the EPP code"
+    },
+    {
+      "content": [
+        {
+          "text": "In the same settings page, request the EPP code, auth code or transfer key. Some registrars show it instantly, others email it. Copy it exactly, including symbols, and do not share it with anyone except the new registrar transfer form."
+        }
+      ],
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Step 3: Start the transfer at the new registrar"
+    },
+    {
+      "content": [
+        {
+          "text": "At the new registrar, choose transfer domain, enter your domain name and paste the EPP code. You normally pay for one extra year of registration, which is added to your existing expiry date, so you do not lose paid time. If you are also moving hosting, our guide on "
+        },
+        {
+          "href": "blog-move-website-new-host-without-downtime.html",
+          "text": "moving your website to a new host without downtime"
+        },
+        {
+          "text": " covers the hosting side. ZedgeHost plans start at Rs 1,499 per year for Starter, Rs 2,999 for Standard, Rs 3,999 for Business and Rs 4,999 for Enterprise, with free SSL, free cPanel, weekly backups and free migration included."
+        }
+      ],
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Step 4: Approve the transfer and wait"
+    },
+    {
+      "content": [
+        {
+          "text": "Both registrars may email you for approval. Approve promptly, then wait. Most .com transfers finish within 5 to 7 days. During this window do not change nameservers, do not edit DNS, and do not let the domain expire. Your website and email should keep working throughout."
+        }
+      ],
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Step 5: Verify DNS after the transfer"
+    },
+    {
+      "content": [
+        {
+          "text": "Once the domain shows in your new account, compare its DNS records against the copy you saved in the checks above. Confirm the website loads, email sends and receives, and SSL is still active. Then turn the transfer lock back on and enable two-factor authentication on the new account."
+        }
+      ],
+      "kind": "paragraph"
+    },
+    {
+      "content": [
+        {
+          "text": "If you are still deciding on a name for a new project instead, read "
+        },
+        {
+          "href": "blog-choose-domain-name-pakistani-business.html",
+          "text": "how to choose a domain name for a Pakistani business"
+        },
+        {
+          "text": " and "
+        },
+        {
+          "href": "blog-register-pk-domain-pakistan.html",
+          "text": "how to register a .pk domain in Pakistan"
+        },
+        {
+          "text": " first. A .pk domain costs Rs 4,999 for 2 years at ZedgeHost."
+        }
+      ],
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Common transfer mistakes to avoid"
+    },
+    {
+      "items": [
+        [
+          {
+            "text": "Starting the transfer days before expiry, then watching the domain expire mid-transfer."
+          }
+        ],
+        [
+          {
+            "text": "Changing nameservers during the transfer, which can take the website and email offline."
+          }
+        ],
+        [
+          {
+            "text": "Using an old email address on the domain record, so approval emails never arrive."
+          }
+        ],
+        [
+          {
+            "text": "Paying a stranger who emails you claiming your domain will expire. Only renew or transfer inside your registrar account."
+          }
+        ],
+        [
+          {
+            "text": "Forgetting email records. If MX records are lost, your business email stops even though the website looks fine."
+          }
+        ]
+      ],
+      "kind": "list"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Transferring to ZedgeHost"
+    },
+    {
+      "content": [
+        {
+          "text": "If you want your domain and hosting together with PKR payments, ZedgeHost accepts Easypaisa, JazzCash, Raast and bank transfer. Hosting plans include free SSL, free cPanel, weekly backups, free website migration, 24/7 support and a 30-day money-back guarantee. See "
+        },
+        {
+          "href": "domain-transfer.html",
+          "text": "domain transfer"
+        },
+        {
+          "text": " to start, or compare plans on the "
+        },
+        {
+          "href": "shared-hosting.html",
+          "text": "shared hosting"
+        },
+        {
+          "text": " and "
+        },
+        {
+          "href": "wordpress-hosting.html",
+          "text": "WordPress hosting"
+        },
+        {
+          "text": " pages. Paying locally is explained in "
+        },
+        {
+          "href": "blog-pay-hosting-jazzcash-easypaisa-pakistan.html",
+          "text": "how to pay for hosting with JazzCash and Easypaisa"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "kind": "paragraph"
+    }
+  ],
+  "canonical": "https://zedgehost.com/blog-transfer-domain-to-new-registrar-pakistan-2027.html",
+  "category": "Domain Guides",
+  "crumb": "Transfer Domain 2027",
+  "cta": {
+    "content": [
+      {
+        "strong": true,
+        "text": "Moving your domain and hosting together?"
+      },
+      {
+        "text": " Every ZedgeHost hosting plan includes free SSL, free cPanel, weekly backups, free website migration and 24/7 support. Pay in PKR with Easypaisa, JazzCash, Raast or bank transfer."
+      }
+    ],
+    "cta": {
+      "href": "domain-transfer.html",
+      "label": "Transfer your domain"
+    }
+  },
+  "date": "20 December 2026",
+  "dateISO": "2026-12-20",
+  "description": "Transfer your domain to a new registrar in Pakistan in 2027 without losing your website or email: unlock the domain, get the EPP code, check the 60-day rule and update DNS safely. Hosting with free SSL and weekly backups from Rs 1,499 per year at ZedgeHost.",
+  "faq": [
+    {
+      "a": "Most .com transfers complete within 5 to 7 days after you approve the transfer and enter the correct EPP code. Some registrars release the domain faster if you approve the outgoing transfer email straight away. Your website and email keep working during the transfer as long as your DNS records stay unchanged.",
+      "q": "How long does a domain transfer take?"
+    },
+    {
+      "a": "No, not if you prepare properly. A registrar transfer changes who manages the domain, not where it points. Keep your nameservers and DNS records exactly as they are during the transfer, and only change hosting after the transfer is complete and verified.",
+      "q": "Will my website go down during a domain transfer?"
+    },
+    {
+      "a": "An EPP code, also called an auth code or transfer key, is a password that proves you own the domain. You get it from your current registrar, usually in the domain settings page after unlocking the domain. Treat it like a password and only paste it into the new registrar transfer form.",
+      "q": "What is an EPP code and where do I find it?"
+    },
+    {
+      "a": "The common reasons are the 60-day lock after registration or a previous transfer, the domain being locked at the current registrar, an expired domain, or privacy protection hiding the approval email. Fix the lock or renew first, then start the transfer again.",
+      "q": "Why is my domain not eligible for transfer?"
+    },
+    {
+      "a": "Yes, .pk domains can be moved between providers, but the process is handled through PKNIC rules and can differ from .com transfers. A .pk domain is registered for a minimum of 2 years and costs Rs 4,999 for 2 years at ZedgeHost. Ask support before starting so the paperwork is right.",
+      "q": "Can I transfer a .pk domain?"
+    }
+  ],
+  "h1": "How to Transfer Your Domain to a New Registrar in Pakistan (2027 Guide)",
+  "hero": {
+    "alt": "Transferring a domain to a new registrar safely",
+    "src": "/assets/img/hosting.webp"
+  },
+  "readTime": "6 min read",
+  "robots": "index, follow, max-image-preview:large",
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "author": {
+        "@type": "Organization",
+        "name": "ZedgeHost Team"
+      },
+      "dateModified": "2026-12-20",
+      "datePublished": "2026-12-20",
+      "description": "Transfer your domain to a new registrar in Pakistan in 2027 without losing your website or email: unlock the domain, get the EPP code, check the 60-day rule and update DNS safely. Hosting with free SSL and weekly backups from Rs 1,499 per year at ZedgeHost.",
+      "headline": "How to Transfer Your Domain to a New Registrar in Pakistan (2027 Guide)",
+      "mainEntityOfPage": "https://zedgehost.com/blog-transfer-domain-to-new-registrar-pakistan-2027.html",
+      "publisher": {
+        "@type": "Organization",
+        "name": "ZedgeHost",
+        "url": "https://zedgehost.com/"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most .com transfers complete within 5 to 7 days after you approve the transfer and enter the correct EPP code. Some registrars release the domain faster if you approve the outgoing transfer email straight away. Your website and email keep working during the transfer as long as your DNS records stay unchanged."
+          },
+          "name": "How long does a domain transfer take?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, not if you prepare properly. A registrar transfer changes who manages the domain, not where it points. Keep your nameservers and DNS records exactly as they are during the transfer, and only change hosting after the transfer is complete and verified."
+          },
+          "name": "Will my website go down during a domain transfer?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An EPP code, also called an auth code or transfer key, is a password that proves you own the domain. You get it from your current registrar, usually in the domain settings page after unlocking the domain. Treat it like a password and only paste it into the new registrar transfer form."
+          },
+          "name": "What is an EPP code and where do I find it?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The common reasons are the 60-day lock after registration or a previous transfer, the domain being locked at the current registrar, an expired domain, or privacy protection hiding the approval email. Fix the lock or renew first, then start the transfer again."
+          },
+          "name": "Why is my domain not eligible for transfer?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, .pk domains can be moved between providers, but the process is handled through PKNIC rules and can differ from .com transfers. A .pk domain is registered for a minimum of 2 years and costs Rs 4,999 for 2 years at ZedgeHost. Ask support before starting so the paperwork is right."
+          },
+          "name": "Can I transfer a .pk domain?"
+        }
+      ]
+    }
+  ],
+  "slug": "blog-transfer-domain-to-new-registrar-pakistan-2027",
+  "title": "How to Transfer Your Domain to a New Registrar in Pakistan (2027 Guide) | ZedgeHost Blog"
+}

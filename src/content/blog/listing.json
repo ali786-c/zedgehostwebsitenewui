@@ -21,6 +21,14 @@
   "subtitle": "Practical guides about web hosting in Pakistan — written to answer the questions people actually search for, with real prices and no jargon. New guides are added regularly.",
   "cards": [
     {
+      "href": "blog-transfer-domain-to-new-registrar-pakistan-2027.html",
+      "category": "Domain Guides",
+      "title": "How to Transfer Your Domain to a New Registrar in Pakistan (2027 Guide)",
+      "description": "Transfer your domain to a new registrar in Pakistan in 2027 without losing your website or email: unlock the domain, get the EPP code, check the 60-day rule and update DNS safely. Hosting with free SSL and weekly backups from Rs 1,499 per year at ZedgeHost.",
+      "meta": "20 December 2026 · 6 min read",
+      "ctaLabel": "Read the guide"
+    },
+    {
       "href": "blog-secure-wordpress-website-pakistan-2027.html",
       "category": "WordPress Guides",
       "title": "How to Secure Your WordPress Website in Pakistan (2027): A Practical Checklist",
