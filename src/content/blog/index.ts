@@ -31,6 +31,7 @@ import speedUpWordpress from './posts/blog-speed-up-wordpress-website-pakistan-2
 import backUpWebsite from './posts/blog-back-up-website-pakistan-2027.json';
 import secureWordpress from './posts/blog-secure-wordpress-website-pakistan-2027.json';
 import transferDomain from './posts/blog-transfer-domain-to-new-registrar-pakistan-2027.json';
+import makeSmallBusinessWebsite from './posts/blog-make-website-small-business-pakistan-2027.json';
 import listingJson from './listing.json';
 
 interface RawPost {
@@ -127,6 +128,7 @@ const rawPosts: RawPost[] = [
   backUpWebsite,
   secureWordpress,
   transferDomain,
+  makeSmallBusinessWebsite,
 ] as unknown as RawPost[];
 
 /** Newest first, matching the legacy listing order. */
