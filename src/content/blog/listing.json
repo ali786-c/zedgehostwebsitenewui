@@ -21,6 +21,14 @@
   "subtitle": "Practical guides about web hosting in Pakistan — written to answer the questions people actually search for, with real prices and no jargon. New guides are added regularly.",
   "cards": [
     {
+      "href": "blog-point-domain-to-hosting-pakistan-2027.html",
+      "category": "Hosting Guides",
+      "title": "How to Point Your Domain to Hosting in Pakistan (2027): Nameservers Explained",
+      "description": "Point your domain to hosting in Pakistan: change nameservers to ns1.my.zedgehost.com and ns2.my.zedgehost.com, or use an A record. Covers .pk domains, email records and propagation time.",
+      "meta": "24 December 2026 · 6 min read",
+      "ctaLabel": "Read the guide"
+    },
+    {
       "href": "blog-make-website-small-business-pakistan-2027.html",
       "category": "Hosting Guides",
       "title": "How to Make a Website for a Small Business in Pakistan (2027): Steps & Real Costs",
