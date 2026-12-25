@@ -1,7 +1,7 @@
 {
  "shared-hosting": {
-  "title": "Cheap Web Hosting in Pakistan | Affordable Shared Hosting - ZedgeHost",
-  "description": "Get cheap web hosting in Pakistan starting at Rs 1,499/year. Free SSL, cPanel, NVMe SSD storage, 99.9% uptime, and 24/7 local support. Buy shared hosting in Pakistan.",
+  "title": "Cheap Web Hosting in Pakistan from Rs 1,499/Year (2027) | ZedgeHost",
+  "description": "Cheap web hosting in Pakistan from Rs 1,499/year, same price on renewal. NVMe, free SSL, cPanel, weekly backups, free migration. Pay with JazzCash or Easypaisa.",
   "canonical": "https://zedgehost.com/shared-hosting.html",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "h1": [
@@ -43,31 +43,63 @@
        "name": "Where can I get cheap web hosting in Pakistan?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Zedgehost offers cheap web hosting in Pakistan starting from Rs. 1,499/year with NVMe SSD speeds, cPanel, free SSL, and local PKR payment methods like Easypaisa and JazzCash."
+        "text": "ZedgeHost offers cheap web hosting in Pakistan starting from Rs 1,499 per year, with NVMe storage, free cPanel, free SSL, weekly backups and local PKR payment through JazzCash, Easypaisa, Raast or bank transfer."
        }
       },
       {
        "@type": "Question",
-       "name": "What is shared hosting in Pakistan?",
+       "name": "How much does web hosting cost in Pakistan?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Shared hosting in Pakistan is an affordable hosting solution where multiple websites share server resources securely while retaining high performance, 99.9% uptime, and top-tier security."
+        "text": "ZedgeHost shared hosting costs Rs 1,499 per year for Starter, Rs 2,999 for Standard, Rs 3,999 for Business and Rs 4,999 for Enterprise. The Starter plan works out to about Rs 125 per month, billed yearly."
        }
       },
       {
        "@type": "Question",
-       "name": "Is cheap web hosting good for small businesses in Pakistan?",
+       "name": "Does the price increase when I renew?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Zedgehost cheap web hosting in Pakistan provides ultra-fast NVMe SSD storage, 1-click WordPress installer, free SSL certificate, and instant local support suitable for small businesses and startups."
+        "text": "No. Each plan renews at the same yearly price shown on this page: Rs 1,499, Rs 2,999, Rs 3,999 or Rs 4,999 depending on the plan you choose."
        }
       },
       {
        "@type": "Question",
-       "name": "What payment methods are accepted for web hosting in Pakistan?",
+       "name": "Can I pay for hosting with JazzCash or Easypaisa?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We accept local Pakistani payment options including JazzCash, Easypaisa, Raast, Credit/Debit cards, and local bank transfers."
+        "text": "Yes. You can pay in Pakistani rupees through JazzCash, Easypaisa, Raast or bank transfer. You do not need a dollar card or an international payment method."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Is cheap web hosting good for a small business in Pakistan?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Shared hosting suits business websites, portfolios, blogs and small online stores that need fast NVMe storage, free SSL, business email and 24/7 support at a low yearly price."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Do I get a free domain with hosting?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Business and Enterprise plans include a free .com domain for the first year. You can also register a .pk domain for Rs 4,999 for two years, or connect a domain you already own."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Can you move my existing website for free?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Free website migration is included with every shared hosting plan. Our team moves your files, database and email, and checks the site after the move."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Which shared hosting plan should I choose?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Choose Starter for one website, Standard for up to five websites, Business for up to twenty websites with a free .com domain, and Enterprise for unlimited websites and storage."
        }
       }
      ]
@@ -158,8 +190,8 @@
   ]
  },
  "wordpress-hosting": {
-  "title": "WordPress Hosting Pakistan | Fast & Cheap Managed WP Hosting - ZedgeHost",
-  "description": "Best WordPress hosting in Pakistan starting at Rs 1,499/year. Ultra-fast LiteSpeed SSD servers, free SSL certificate, 1-click WP install, and 24/7 local PKR support.",
+  "title": "WordPress Hosting Pakistan from Rs 1,499/Year (2027) | ZedgeHost",
+  "description": "WordPress hosting in Pakistan from Rs 1,499/year, same price on renewal. LiteSpeed, NVMe, free SSL, weekly backups, free migration. Pay with JazzCash or Easypaisa.",
   "canonical": "https://zedgehost.com/wordpress-hosting.html",
   "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
   "h1": [
@@ -201,7 +233,7 @@
        "name": "What is the best WordPress hosting in Pakistan?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Zedgehost provides the best managed WordPress hosting in Pakistan featuring LiteSpeed SSD caching, free SSL certificates, automatic weekly backups, and 24/7 local PKR customer support."
+        "text": "The best WordPress hosting in Pakistan combines fast NVMe storage, LiteSpeed caching, free SSL, weekly backups, free migration and PKR payment. ZedgeHost WordPress hosting starts at Rs 1,499 per year with all of these included."
        }
       },
       {
@@ -209,15 +241,15 @@
        "name": "How much does WordPress hosting cost in Pakistan?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "WordPress hosting at Zedgehost starts from just Rs 1,499/year with free SSL, NVMe SSD storage, 1-click WordPress install, and local payment methods like Easypaisa, JazzCash, and Raast."
+        "text": "ZedgeHost WordPress hosting costs Rs 1,499 per year for Starter, Rs 2,999 for Standard, Rs 3,999 for Business and Rs 4,999 for Enterprise. Starter works out to about Rs 125 per month, billed yearly."
        }
       },
       {
        "@type": "Question",
-       "name": "Do you provide free WordPress website migration?",
+       "name": "Does the price increase when I renew?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, Zedgehost offers 100% free expert migration for moving your existing WordPress site from any host to Zedgehost without any downtime."
+        "text": "No. Each WordPress plan renews at the same yearly price shown on this page, so your second year costs the same as your first."
        }
       },
       {
@@ -225,7 +257,39 @@
        "name": "Can I pay for WordPress hosting in PKR?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, you can pay directly in Pakistani Rupees (PKR) via JazzCash, Easypaisa, Raast, or local Pakistan bank transfers."
+        "text": "Yes. You can pay in Pakistani rupees through JazzCash, Easypaisa, Raast or bank transfer. No dollar card is needed."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Do you provide free WordPress website migration?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Free WordPress migration is included with every plan. Our team moves your files, database and email, then checks the site after the move."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Is WordPress hosting good for a WooCommerce store?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Business and Enterprise plans are tuned for WooCommerce stores, with more storage, LiteSpeed caching and a free .com domain for the first year."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Do I get a free domain with WordPress hosting?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Business and Enterprise plans include a free .com domain for the first year. You can also register a .pk domain for Rs 4,999 for two years, or connect a domain you already own."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Which WordPress plan should I choose?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Choose Starter for one blog or business site, Standard for up to five sites, Business for stores and agencies with up to twenty sites, and Enterprise for unlimited sites and storage."
        }
       }
      ]
