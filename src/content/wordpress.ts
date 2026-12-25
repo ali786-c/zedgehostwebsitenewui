@@ -185,63 +185,80 @@ const autoFeatures: Feature[] = [
   {
     icon: 'bolt',
     title: 'Auto-Caching',
-    text: 'Get the best-performing WordPress sites with our Cloud Hosting. With cache and CDN auto-configured on all your packages, pages load much faster with the least amount of resources.',
+    text: 'LiteSpeed Cache is enabled for WordPress, so cached pages are served quickly and your site stays fast for visitors on mobile data.',
   },
   {
     icon: 'backup',
     title: 'Auto-Backups',
-    text: 'Get a time machine for all your WordPress sites. With CodeGuard automatically set up for any site you create, your data is always protected and regularly backed up.',
+    text: 'Automated weekly backups protect your WordPress files and database, so a bad update or mistake does not mean starting again.',
   },
 ];
 
 const faqs: FaqItem[] = [
   {
-    q: 'Why choose managed WordPress hosting?',
-    a: 'Managed WordPress hosting reduces technical overhead so you can focus on content, marketing, and business growth without worrying about server maintenance.',
+    q: 'What is the best WordPress hosting in Pakistan?',
+    a: 'The best WordPress hosting in Pakistan combines fast NVMe storage, LiteSpeed caching, free SSL, weekly backups, free migration and PKR payment. ZedgeHost WordPress hosting starts at Rs 1,499 per year with all of these included.',
   },
   {
-    q: 'Is it suitable for blogs and online stores?',
-    a: 'Yes. WordPress hosting is ideal for blogs, business websites, and stores that need responsive performance and easy content management.',
+    q: 'How much does WordPress hosting cost in Pakistan?',
+    a: 'ZedgeHost WordPress hosting costs Rs 1,499 per year for Starter, Rs 2,999 for Standard, Rs 3,999 for Business and Rs 4,999 for Enterprise. Starter works out to about Rs 125 per month, billed yearly.',
   },
   {
-    q: 'Does it include security features?',
-    a: 'Yes. Features typically include SSL, malware protection, backups, and monitoring to keep WordPress websites secure.',
+    q: 'Does the price increase when I renew?',
+    a: 'No. Each WordPress plan renews at the same yearly price shown on this page, so your second year costs the same as your first.',
   },
   {
-    q: 'Can I migrate my existing site?',
-    a: 'Yes. Zedgehost can help migrate your current WordPress site to a more optimized hosting environment with minimal disruption.',
+    q: 'Can I pay for WordPress hosting in PKR?',
+    a: 'Yes. You can pay in Pakistani rupees through JazzCash, Easypaisa, Raast or bank transfer. No dollar card is needed.',
   },
   {
-    q: 'Can I upgrade my WordPress Hosting plan?',
-    a: 'No, You cannot change upgrade or downgrade plans, however the amount of RAM and CPU cores for your plan can be upgraded.',
+    q: 'Do you provide free WordPress website migration?',
+    a: 'Yes. Free WordPress migration is included with every plan. Our team moves your files, database and email, then checks the site after the move.',
   },
   {
-    q: 'Can I add more WordPress installations to an existing plan?',
-    a: 'No, you cannot add more WordPress installations to any plan. The number of WordPress installations will remain fixed.',
+    q: 'Is WordPress hosting good for a WooCommerce store?',
+    a: 'Yes. Business and Enterprise plans are tuned for WooCommerce stores, with more storage, LiteSpeed caching and a free .com domain for the first year.',
   },
   {
-    q: 'Can SiteLock and CodeGuard packages be upgraded?',
-    a: 'Currently, the included SiteLock and CodeGuard plans cannot be upgraded.',
+    q: 'Do I get a free domain with WordPress hosting?',
+    a: 'Business and Enterprise plans include a free .com domain for the first year. You can also register a .pk domain for Rs 4,999 for two years, or connect a domain you already own.',
   },
   {
-    q: 'Can I use an external email service with WordPress Hosting?',
-    a: 'Yes, you can use any 3rd party email service for your domain. In case you are using the default name servers provided with WordPress Hosting, please contact our Support team to update the relevant DNS records for your blog.',
+    q: 'Which WordPress plan should I choose?',
+    a: 'Choose Starter for one blog or business site, Standard for up to five sites, Business for stores and agencies with up to twenty sites, and Enterprise for unlimited sites and storage.',
+  },
+];
+
+const pakistanFeatures: Feature[] = [
+  {
+    icon: 'card',
+    title: 'Pay in PKR, No Dollar Card',
+    text: 'Pay through JazzCash, Easypaisa, Raast or bank transfer. Prices stay in Pakistani rupees at checkout and at renewal.',
   },
   {
-    q: 'Can I use an existing certificate with my blog?',
-    a: 'No, you cannot use an existing certificate. You will need to generate a CSR from the WordPress Hosting panel and get a certificate issued which can be installed from the panel.',
+    icon: 'refresh',
+    title: 'Free WordPress Migration',
+    text: 'Moving from another host? We migrate your WordPress site, database and email for free and check it after the move.',
   },
   {
-    q: 'Will WordPress be updated automatically?',
-    a: 'Yes, WordPress core updates will be enabled by default.',
+    icon: 'bolt',
+    title: 'LiteSpeed Cache for WordPress',
+    text: 'LiteSpeed web server with WordPress caching and NVMe storage keeps blogs and stores fast, including on mobile data.',
   },
   {
-    q: 'Is there a money back period for WordPress Hosting?',
-    a: 'No, WordPress Hosting does not have a money back period.',
+    icon: 'globe',
+    title: '.pk and .com Domains',
+    text: 'Register a .pk domain for Rs 4,999 for two years, or get a free .com domain for the first year on Business and Enterprise plans.',
   },
   {
-    q: 'Is Multisite supported with WordPress Hosting?',
-    a: 'No, Multisite is not supported.',
+    icon: 'shield',
+    title: 'Security and Weekly Backups',
+    text: 'Free SSL, brute force protection and automated weekly backups protect your WordPress site from day one.',
+  },
+  {
+    icon: 'headset',
+    title: '24/7 WordPress Support',
+    text: 'Get help day and night from a Pakistan based team that works with WordPress every day.',
   },
 ];
 
@@ -260,8 +277,8 @@ export const wordpressHostingPage: ProductPageData = {
     {
       kind: 'split',
       data: {
-        eyebrow: 'Wordpress With Cloud',
-        title: 'Your WordPress Site - powered by our Cloud Hosting',
+        eyebrow: 'WordPress Performance',
+        title: 'Your WordPress Site, Powered by LiteSpeed and NVMe',
         text: 'Build your first website with ease using essential hosting features.',
         points: ['Blazing-Fast Load Time', 'Instant Scaling', 'Automatic Failover'],
         icon: 'check-circle',
@@ -275,7 +292,7 @@ export const wordpressHostingPage: ProductPageData = {
     {
       kind: 'features',
       eyebrow: 'Features',
-      title: 'WordpressHosting Backed by Industry-Leading Features',
+      title: 'WordPress Hosting Backed by Industry-Leading Features',
       subtitle:
         'All hosting types with the features you’ll need. One platform. Ready to deploy, scale, and grow.',
       features: industryFeatures,
@@ -284,7 +301,7 @@ export const wordpressHostingPage: ProductPageData = {
       kind: 'split',
       data: {
         eyebrow: 'Security',
-        title: 'WordPress powers 27% of websites on the Internet',
+        title: 'Everything WordPress Needs, Ready to Use',
         text: 'Build anything - a blog, a static website or an ecommerce shop.',
         points: ['Ready-made Themes', 'SEO-friendly', 'Diversified Plugins'],
         icon: 'shield',
@@ -300,6 +317,56 @@ export const wordpressHostingPage: ProductPageData = {
         'Dependable, secure, and high-performing - our hosting solutions grow with your business.',
       features: autoFeatures,
       tone: 'mint',
+    },
+    {
+      kind: 'comparison',
+      data: {
+        eyebrow: 'Compare Plans',
+        title: 'Compare WordPress Hosting Plans in Pakistan',
+        subtitle:
+          'Every plan includes free SSL, free cPanel, weekly backups, free migration and 24/7 WordPress support. Renewal prices are the same as the prices shown here.',
+      },
+    },
+    {
+      kind: 'features',
+      eyebrow: 'Made for Pakistan',
+      title: 'Why Pakistani WordPress Owners Choose ZedgeHost',
+      subtitle:
+        'Fast WordPress hosting is only half the job. Local payment, free migration and support that answers are the other half.',
+      features: pakistanFeatures,
+    },
+    {
+      kind: 'prose',
+      data: {
+        eyebrow: 'Honest Pricing',
+        title: 'What WordPress Hosting in Pakistan Should Cost',
+        paragraphs: [
+          'WordPress hosting in Pakistan should be judged on the full yearly bill and the renewal price, not only a first month offer. ZedgeHost Starter costs Rs 1,499 per year, about Rs 125 per month, and renews at the same price. Standard is Rs 2,999 per year for up to five websites, Business is Rs 3,999 per year with a free .com domain for the first year, and Enterprise is Rs 4,999 per year with unlimited websites and storage.',
+          'Every plan is set up for WordPress: one click installation, LiteSpeed caching, NVMe storage, free SSL, automated weekly backups and free migration from your current host. You pay in Pakistani rupees through JazzCash, Easypaisa, Raast or bank transfer, with 24/7 support from a local team.',
+          'Starter suits a blog or a single business website. Choose Business or Enterprise for a WooCommerce store, client websites or higher traffic, where extra storage, databases and caching headroom matter most.',
+        ],
+      },
+    },
+    {
+      kind: 'steps',
+      data: {
+        eyebrow: 'Get Started',
+        title: 'Launch Your WordPress Site in Three Steps',
+        items: [
+          {
+            title: 'Choose your plan',
+            text: 'Pick Starter for one site, or Business for a store with a free .com domain for the first year.',
+          },
+          {
+            title: 'Pay in PKR',
+            text: 'Pay through JazzCash, Easypaisa, Raast or bank transfer. No dollar card is needed.',
+          },
+          {
+            title: 'Install or migrate',
+            text: 'Install WordPress in one click from cPanel, or ask our team to migrate your existing site for free.',
+          },
+        ],
+      },
     },
   ],
   cta: supportCta,
