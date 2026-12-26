@@ -99,7 +99,7 @@ const resellerSections: ProductSection[] = [
           title: 'Programming Support',
           items: [
             'PHP: 8.3, 8.2 & 8.1',
-            'Perl, Python, RoR, GD, cURL, CGI, mcrypt3',
+            'Perl, RoR, GD, cURL, CGI, mcrypt3',
             'Apache 2.4x',
             'MySQL 5.7',
             'Ruby On Rails',

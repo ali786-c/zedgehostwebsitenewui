@@ -18,7 +18,7 @@ const sharedSpecs = (
   { value: 'Free', label: 'SSL Certificate' },
   { value: '24/7', label: 'Dedicated Support' },
   { value: '1-Click', label: 'WordPress Install' },
-  { value: 'Multi-Language', label: 'Python, Node.js, PHP' },
+  { value: 'Multi-Language', label: 'Node.js, PHP' },
 ];
 
 export const sharedHostingPlans: Plan[] = [
@@ -105,7 +105,7 @@ export const sharedHostingPlans: Plan[] = [
         { value: 'Free', label: 'SSL Certificate' },
         { value: '24/7 Priority', label: 'VIP Support' },
         { value: '1-Click', label: 'WordPress Install' },
-        { value: 'Multi-Language', label: 'Python, Node.js, PHP' },
+        { value: 'Multi-Language', label: 'Node.js, PHP' },
       ],
       more: [
         'Free cPanel Control Panel',
