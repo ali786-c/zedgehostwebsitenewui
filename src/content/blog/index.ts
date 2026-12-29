@@ -36,6 +36,7 @@ import pointDomainToHosting from './posts/blog-point-domain-to-hosting-pakistan-
 import sharedVsWordpress from './posts/blog-shared-hosting-vs-wordpress-hosting-pakistan-2027.json';
 import vpsCost2027 from './posts/blog-vps-hosting-cost-pakistan-2027.json';
 import woocommerceHosting2027 from './posts/blog-woocommerce-hosting-pakistan-2027.json';
+import bestHosting2027 from './posts/blog-best-web-hosting-pakistan-2027.json';
 import listingJson from './listing.json';
 
 interface RawPost {
@@ -137,6 +138,7 @@ const rawPosts: RawPost[] = [
   sharedVsWordpress,
   vpsCost2027,
   woocommerceHosting2027,
+  bestHosting2027,
 ] as unknown as RawPost[];
 
 /** Newest first, matching the legacy listing order. */
