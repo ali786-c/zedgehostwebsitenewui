@@ -1,0 +1,407 @@
+{
+  "answer": [
+    {
+      "strong": true,
+      "text": "Short answer:"
+    },
+    {
+      "text": " At ZedgeHost, annual Business (Rs 3,999 per year), Enterprise (Rs 4,999 per year) and Cloud hosting plans include a free .com domain for the first year. You pay only the hosting price in year one. From year two, the domain renews at Rs 3,999 per year plus your hosting renewal. Starter (Rs 1,499 per year) does not include a domain."
+    }
+  ],
+  "author": "ZedgeHost Team",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "What a free domain offer actually means"
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        {
+          "text": "A free .com domain with hosting means the hosting company registers a new .com domain for you and covers the first year registration cost when you buy a qualifying hosting plan. You pay for hosting, and the domain is added at Rs 0 for year one. It is not free forever: from the second year you renew the domain at its normal renewal price, separately from hosting."
+        }
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        {
+          "text": "This matters in Pakistan because a .com domain on its own is not cheap. At ZedgeHost, .com registration is Rs 2,999 for the first year and renewal is Rs 3,999 per year. Getting the first year included with hosting saves that Rs 2,999 on day one, which is real money for a new business website."
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Which ZedgeHost plans include a free .com"
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        {
+          "text": "The free .com domain for the first year is included with annual Business and Enterprise plans on "
+        },
+        {
+          "href": "shared-hosting.html",
+          "text": "shared hosting"
+        },
+        {
+          "text": " and "
+        },
+        {
+          "href": "wordpress-hosting.html",
+          "text": "WordPress hosting"
+        },
+        {
+          "text": ", and with "
+        },
+        {
+          "href": "cloud-hosting.html",
+          "text": "cloud hosting"
+        },
+        {
+          "text": " plans. Starter and Standard are priced lower and do not include a domain, so you add one separately if you need it."
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "head": [
+        [
+          {
+            "text": "Plan"
+          }
+        ],
+        [
+          {
+            "text": "Price per year"
+          }
+        ],
+        [
+          {
+            "text": "Free .com first year"
+          }
+        ]
+      ],
+      "rows": [
+        [
+          [
+            {
+              "text": "Starter"
+            }
+          ],
+          [
+            {
+              "text": "Rs 1,499"
+            }
+          ],
+          [
+            {
+              "text": "No"
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "text": "Standard"
+            }
+          ],
+          [
+            {
+              "text": "Rs 2,999"
+            }
+          ],
+          [
+            {
+              "text": "No"
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "text": "Business"
+            }
+          ],
+          [
+            {
+              "text": "Rs 3,999"
+            }
+          ],
+          [
+            {
+              "text": "Yes"
+            }
+          ]
+        ],
+        [
+          [
+            {
+              "text": "Enterprise"
+            }
+          ],
+          [
+            {
+              "text": "Rs 4,999"
+            }
+          ],
+          [
+            {
+              "text": "Yes"
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        {
+          "text": "Every plan, with or without a free domain, includes free SSL, free cPanel, weekly backups, free website migration, 24/7 support and a 30-day money-back guarantee. If you are comparing plans, our guide to "
+        },
+        {
+          "href": "blog-best-web-hosting-pakistan-2027.html",
+          "text": "choosing the best web hosting in Pakistan in 2027"
+        },
+        {
+          "text": " walks through the decision."
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "The maths: Business with free domain vs Starter plus domain"
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        {
+          "text": "Compare the full first year total, not only the plan price. Starter hosting at Rs 1,499 plus a .com domain at Rs 2,999 costs Rs 4,498 for the first year, for one website. Business hosting at Rs 3,999 with the .com included costs Rs 3,999, and gives you room for more websites, more storage and more email accounts. For a business that knows it needs a domain, Business is usually the better first year deal."
+        }
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        {
+          "text": "If you already own a domain, the comparison flips: Starter at Rs 1,499 is the cheapest way to host one website, and you simply point your existing domain to the hosting. Read "
+        },
+        {
+          "href": "blog-point-domain-to-hosting-pakistan-2027.html",
+          "text": "how to point a domain to hosting"
+        },
+        {
+          "text": " before you change nameservers."
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "What happens in year two"
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        {
+          "text": "Two renewals arrive in year two, and honest hosting tells you both prices before you buy. The hosting renews at the plan price, for example Rs 3,999 per year for Business. The domain renews at the normal .com renewal price, Rs 3,999 per year at ZedgeHost. So a Business plan with a free first year domain costs Rs 3,999 in year one and Rs 7,998 in year two if you keep both."
+        }
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        {
+          "text": "That is still predictable, and predictability is the point. The trap to avoid anywhere is a tiny first year price with a renewal price you only discover later. Always check the renewal price of both hosting and domain before ordering."
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "How to claim the free .com domain"
+    },
+    {
+      "kind": "list",
+      "items": [
+        [
+          {
+            "text": "Choose a Business, Enterprise or Cloud plan on annual billing."
+          }
+        ],
+        [
+          {
+            "text": "During checkout, register a new .com domain with the order so the first year shows at Rs 0."
+          }
+        ],
+        [
+          {
+            "text": "Check the invoice total before paying: hosting price only, domain Rs 0 for year one."
+          }
+        ],
+        [
+          {
+            "text": "Pay in PKR with Easypaisa, JazzCash, Raast or bank transfer, and keep the payment screenshot until activation."
+          }
+        ]
+      ]
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        {
+          "text": "If the domain name you want is taken, try a shorter or clearer variation instead of adding numbers and hyphens. Our guide to "
+        },
+        {
+          "href": "blog-choose-domain-name-pakistani-business.html",
+          "text": "choosing a domain name for a Pakistani business"
+        },
+        {
+          "text": " helps you pick a name customers can spell. You can also search availability on the "
+        },
+        {
+          "href": "domain-search.html",
+          "text": "domain search page"
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Free domain or cheap domain: which is better"
+    },
+    {
+      "kind": "paragraph",
+      "content": [
+        {
+          "text": "If you only need a domain and no hosting yet, registering a .com on its own at Rs 2,999, or Rs 2,499 with the COM2499 promo code, is the right move. If you need hosting and a domain together, a qualifying plan with the domain included saves more. The wrong move is buying hosting and a domain separately without comparing the combined first year total."
+        }
+      ]
+    }
+  ],
+  "canonical": "https://zedgehost.com/blog-free-com-domain-with-hosting-pakistan-2027.html",
+  "category": "Domains",
+  "crumb": "Free .com domain 2027",
+  "cta": {
+    "content": [
+      {
+        "strong": true,
+        "text": "Get your free .com domain."
+      },
+      {
+        "text": " Business hosting is Rs 3,999 per year with a free .com domain for the first year, free SSL, free cPanel, weekly backups, free migration and PKR payments through Easypaisa, JazzCash, Raast or bank transfer."
+      }
+    ],
+    "cta": {
+      "href": "shared-hosting.html",
+      "label": "See hosting plans"
+    }
+  },
+  "date": "30 December 2026",
+  "dateISO": "2026-12-30",
+  "description": "How a free .com domain with hosting works in Pakistan in 2027: which ZedgeHost plans include it, first year and renewal prices, and what to check before you order.",
+  "faq": [
+    {
+      "q": "Which ZedgeHost plans include a free .com domain?",
+      "a": "Business and Enterprise shared and WordPress hosting, and Cloud hosting plans, include a free .com domain for the first year on annual billing. Business is Rs 3,999 per year and Enterprise is Rs 4,999 per year. Starter at Rs 1,499 per year and Standard at Rs 2,999 per year do not include a free domain."
+    },
+    {
+      "q": "Is the .com domain really free?",
+      "a": "Yes, for the first year, when you order a qualifying annual hosting plan and register a new .com domain with it. You pay the hosting price only. From the second year, the domain renews at the normal .com renewal price, Rs 3,999 per year at ZedgeHost, plus your hosting renewal."
+    },
+    {
+      "q": "What does a .com domain cost without hosting?",
+      "a": "At ZedgeHost a .com domain is Rs 2,999 to register for the first year, Rs 2,999 to transfer, and Rs 3,999 per year to renew. With the COM2499 promo code, registration is Rs 2,499 for the first year."
+    },
+    {
+      "q": "Can I use my existing domain instead?",
+      "a": "Yes. If you already own a domain, order hosting only and point your domain to ZedgeHost by updating its nameservers to ns1.my.zedgehost.com and ns2.my.zedgehost.com. Free website migration is included with every plan."
+    },
+    {
+      "q": "Can I pay in PKR with Easypaisa or JazzCash?",
+      "a": "Yes. ZedgeHost accepts Easypaisa, JazzCash, Raast and bank transfer in PKR, so you do not need an international card to buy hosting or a domain."
+    }
+  ],
+  "h1": "Free .com Domain With Hosting in Pakistan (2027): How It Works",
+  "hero": {
+    "alt": "Free .com domain with hosting in Pakistan 2027",
+    "src": "/assets/img/hosting.webp"
+  },
+  "readTime": "5 min read",
+  "robots": "index, follow, max-image-preview:large",
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "author": {
+        "@type": "Organization",
+        "name": "ZedgeHost Team"
+      },
+      "dateModified": "2026-12-30",
+      "datePublished": "2026-12-30",
+      "description": "How a free .com domain with hosting works in Pakistan in 2027: which ZedgeHost plans include it, first year and renewal prices, and what to check before you order.",
+      "headline": "Free .com Domain With Hosting in Pakistan (2027): How It Works",
+      "image": "https://zedgehost.com/assets/img/hosting.webp",
+      "mainEntityOfPage": "https://zedgehost.com/blog-free-com-domain-with-hosting-pakistan-2027.html",
+      "publisher": {
+        "@type": "Organization",
+        "name": "ZedgeHost",
+        "url": "https://zedgehost.com/"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which ZedgeHost plans include a free .com domain?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Business and Enterprise shared and WordPress hosting, and Cloud hosting plans, include a free .com domain for the first year on annual billing. Business is Rs 3,999 per year and Enterprise is Rs 4,999 per year. Starter at Rs 1,499 per year and Standard at Rs 2,999 per year do not include a free domain."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the .com domain really free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, for the first year, when you order a qualifying annual hosting plan and register a new .com domain with it. You pay the hosting price only. From the second year, the domain renews at the normal .com renewal price, Rs 3,999 per year at ZedgeHost, plus your hosting renewal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a .com domain cost without hosting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At ZedgeHost a .com domain is Rs 2,999 to register for the first year, Rs 2,999 to transfer, and Rs 3,999 per year to renew. With the COM2499 promo code, registration is Rs 2,499 for the first year."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use my existing domain instead?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. If you already own a domain, order hosting only and point your domain to ZedgeHost by updating its nameservers to ns1.my.zedgehost.com and ns2.my.zedgehost.com. Free website migration is included with every plan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I pay in PKR with Easypaisa or JazzCash?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. ZedgeHost accepts Easypaisa, JazzCash, Raast and bank transfer in PKR, so you do not need an international card to buy hosting or a domain."
+          }
+        }
+      ]
+    }
+  ],
+  "slug": "blog-free-com-domain-with-hosting-pakistan-2027",
+  "title": "Free .com Domain With Hosting in Pakistan (2027): How It Works | ZedgeHost Blog"
+}
