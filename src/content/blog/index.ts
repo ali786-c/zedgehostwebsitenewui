@@ -38,6 +38,7 @@ import vpsCost2027 from './posts/blog-vps-hosting-cost-pakistan-2027.json';
 import woocommerceHosting2027 from './posts/blog-woocommerce-hosting-pakistan-2027.json';
 import bestHosting2027 from './posts/blog-best-web-hosting-pakistan-2027.json';
 import freeComDomain2027 from './posts/blog-free-com-domain-with-hosting-pakistan-2027.json';
+import renewDomain2027 from './posts/blog-renew-domain-name-pakistan-2027.json';
 import listingJson from './listing.json';
 
 interface RawPost {
@@ -141,6 +142,7 @@ const rawPosts: RawPost[] = [
   woocommerceHosting2027,
   bestHosting2027,
   freeComDomain2027,
+  renewDomain2027,
 ] as unknown as RawPost[];
 
 /** Newest first, matching the legacy listing order. */
