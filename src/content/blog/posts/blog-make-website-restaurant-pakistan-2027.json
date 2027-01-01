@@ -1,0 +1,498 @@
+{
+  "answer": [
+    {
+      "strong": true,
+      "text": "Short answer:"
+    },
+    {
+      "text": " Register a short domain, buy Starter hosting at Rs 1,499 per year, install WordPress from cPanel, publish a text menu with prices, and add call and WhatsApp order buttons. With a .com domain at Rs 2,999 for the first year, the first year total is Rs 4,498 at ZedgeHost."
+    }
+  ],
+  "author": "ZedgeHost Team",
+  "blocks": [
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "What a restaurant website must do first"
+    },
+    {
+      "content": [
+        {
+          "text": "A restaurant website in Pakistan has one main job: help a hungry customer decide fast. That means the menu with current prices, your location and opening hours, a phone number that works, and an easy way to order or book. Everything else, including online payment and loyalty offers, can come later."
+        }
+      ],
+      "kind": "paragraph"
+    },
+    {
+      "content": [
+        {
+          "text": "Most customers will open your site on a phone, often from a Google search or a shared WhatsApp link. Keep the first screen simple: restaurant name, area or city, opening hours, and buttons for the menu, calling and WhatsApp. A slow or confusing homepage loses the order before the menu even loads."
+        }
+      ],
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Step 1: Choose a domain name customers can spell"
+    },
+    {
+      "content": [
+        {
+          "text": "Use your restaurant name if it is available, and keep it short. Avoid hyphens, numbers and spellings that staff have to explain on every call. Our guide to "
+        },
+        {
+          "href": "blog-choose-domain-name-pakistani-business.html",
+          "text": "choosing a domain name for a Pakistani business"
+        },
+        {
+          "text": " covers the shortlist process in detail."
+        }
+      ],
+      "kind": "paragraph"
+    },
+    {
+      "content": [
+        {
+          "text": "At ZedgeHost, a .com domain registers for Rs 2,999 for the first year and renews at Rs 3,999 per year. A .pk domain costs Rs 4,999 for 2 years, because .pk domains run on a two year minimum. Check availability on the "
+        },
+        {
+          "href": "domain-search.html",
+          "text": "domain search page"
+        },
+        {
+          "text": " and register the domain in your own name and email address, not in a developer account."
+        }
+      ],
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Step 2: Pick hosting that fits one restaurant"
+    },
+    {
+      "content": [
+        {
+          "text": "A menu website does not need a big server. It needs fast loading on mobile data, free SSL for the padlock, backups, and support when something breaks during dinner hours. Compare the "
+        },
+        {
+          "href": "shared-hosting.html",
+          "text": "shared hosting plans"
+        },
+        {
+          "text": " and "
+        },
+        {
+          "href": "wordpress-hosting.html",
+          "text": "WordPress hosting plans"
+        },
+        {
+          "text": " before you order."
+        }
+      ],
+      "kind": "paragraph"
+    },
+    {
+      "items": [
+        [
+          {
+            "text": "Starter at Rs 1,499 per year: 1 website and 20 GB NVMe storage, enough for a single restaurant menu site."
+          }
+        ],
+        [
+          {
+            "text": "Standard at Rs 2,999 per year: 5 websites and 50 GB NVMe storage, useful if each branch gets its own site."
+          }
+        ],
+        [
+          {
+            "text": "Business at Rs 3,999 per year: 20 websites, 100 GB NVMe storage and a free .com domain for the first year."
+          }
+        ],
+        [
+          {
+            "text": "Enterprise at Rs 4,999 per year: unlimited websites and storage for a growing chain."
+          }
+        ]
+      ],
+      "kind": "list"
+    },
+    {
+      "content": [
+        {
+          "text": "Every plan includes free SSL, free cPanel, weekly backups, free website migration, 24/7 support and a 30-day money-back guarantee. You can pay in PKR through Easypaisa, JazzCash, Raast or bank transfer, which our "
+        },
+        {
+          "href": "blog-pay-hosting-jazzcash-easypaisa-pakistan.html",
+          "text": "JazzCash and Easypaisa payment guide"
+        },
+        {
+          "text": " explains step by step."
+        }
+      ],
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Step 3: Build the pages customers actually use"
+    },
+    {
+      "content": [
+        {
+          "text": "Install WordPress from cPanel in one click, pick a clean free theme, and create only the pages a restaurant needs at launch. Our "
+        },
+        {
+          "href": "blog-start-wordpress-blog-pakistan.html",
+          "text": "WordPress setup guide for Pakistan"
+        },
+        {
+          "text": " walks through the install screens."
+        }
+      ],
+      "kind": "paragraph"
+    },
+    {
+      "items": [
+        [
+          {
+            "text": "Home: name, city or area, opening hours, and buttons for menu, call and WhatsApp."
+          }
+        ],
+        [
+          {
+            "text": "Menu: categories such as starters, mains, BBQ, Chinese, desserts and drinks, with prices in rupees and clear portion sizes."
+          }
+        ],
+        [
+          {
+            "text": "Deals: current family deals and lunch offers, with the validity date written on the page."
+          }
+        ],
+        [
+          {
+            "text": "Gallery: real photos of your food and dining area, compressed so pages stay fast."
+          }
+        ],
+        [
+          {
+            "text": "Location and contact: full address, a map link, phone and WhatsApp numbers, and delivery areas."
+          }
+        ],
+        [
+          {
+            "text": "About: a short story of the restaurant and what it is known for."
+          }
+        ]
+      ],
+      "kind": "list"
+    },
+    {
+      "content": [
+        {
+          "text": "Write the menu as text on the page, not only as a photo of a printed menu. Text menus load faster, customers can search them, and Google can read your dishes and prices. Update prices on the page the same day they change in the restaurant, because an old price online creates arguments at the counter."
+        }
+      ],
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Step 4: Take orders the simple way first"
+    },
+    {
+      "content": [
+        {
+          "text": "Start with WhatsApp ordering. Put a WhatsApp button on the menu page and in the header, and ask customers to send their name, items and address in one message. Staff confirm the order and delivery time in the same chat. This needs no payment gateway and no extra monthly cost."
+        }
+      ],
+      "kind": "paragraph"
+    },
+    {
+      "content": [
+        {
+          "text": "When order volume grows, add a cart and checkout with WooCommerce. Our "
+        },
+        {
+          "href": "blog-woocommerce-hosting-pakistan-2027.html",
+          "text": "WooCommerce hosting guide for Pakistan"
+        },
+        {
+          "text": " explains which plan a store needs, and the "
+        },
+        {
+          "href": "blog-start-online-store-pakistan-2027.html",
+          "text": "online store guide"
+        },
+        {
+          "text": " covers products, payments and delivery settings."
+        }
+      ],
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Step 5: Help local customers find you"
+    },
+    {
+      "content": [
+        {
+          "text": "A website alone does not bring walk-in customers. Create or claim your free Google Business Profile with the same name, address, phone number and hours as your website, then link it to your menu page. Consistency matters: if the hours or phone number differ between Google and your site, customers trust neither."
+        }
+      ],
+      "kind": "paragraph"
+    },
+    {
+      "content": [
+        {
+          "text": "Add your city and area naturally in page titles and headings, for example a menu page for your branch area. Ask satisfied customers for Google reviews, and reply politely to every review. If you want the full picture first, read our guide to "
+        },
+        {
+          "href": "blog-make-website-small-business-pakistan-2027.html",
+          "text": "making a website for a small business in Pakistan"
+        },
+        {
+          "text": "."
+        }
+      ],
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "First year cost at ZedgeHost"
+    },
+    {
+      "content": [
+        {
+          "text": "Building it yourself with WordPress, the first year is simple maths. Starter hosting at Rs 1,499 per year plus a .com domain at Rs 2,999 for the first year gives a total of Rs 4,498. Business hosting at Rs 3,999 per year includes a free .com domain for the first year, so the first year total is Rs 3,999, and the domain renews at Rs 3,999 per year from year two. Our "
+        },
+        {
+          "href": "blog-web-hosting-cost-pakistan-2027.html",
+          "text": "2027 hosting cost guide"
+        },
+        {
+          "text": " breaks down every plan, and the "
+        },
+        {
+          "href": "blog-free-com-domain-with-hosting-pakistan-2027.html",
+          "text": "free .com domain guide"
+        },
+        {
+          "text": " explains the offer conditions."
+        }
+      ],
+      "kind": "paragraph"
+    },
+    {
+      "content": [
+        {
+          "text": "If you already have a website with another host and want to move, migration is free on every ZedgeHost plan. See "
+        },
+        {
+          "href": "how-it-works.html",
+          "text": "how ZedgeHost works"
+        },
+        {
+          "text": " or the "
+        },
+        {
+          "href": "blog-move-website-new-host-without-downtime.html",
+          "text": "website migration guide"
+        },
+        {
+          "text": " for the process."
+        }
+      ],
+      "kind": "paragraph"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Common restaurant website mistakes"
+    },
+    {
+      "items": [
+        [
+          {
+            "text": "Menu uploaded only as a heavy photo or PDF, with no text prices Google can read."
+          }
+        ],
+        [
+          {
+            "text": "No phone or WhatsApp number visible on mobile without scrolling."
+          }
+        ],
+        [
+          {
+            "text": "Old prices and expired deals left online for months."
+          }
+        ],
+        [
+          {
+            "text": "Domain registered in a developer or agency account instead of the restaurant owner account."
+          }
+        ],
+        [
+          {
+            "text": "Huge uncompressed food photos that make the menu page slow on mobile data."
+          }
+        ],
+        [
+          {
+            "text": "Opening hours on Google that do not match the hours on the website."
+          }
+        ]
+      ],
+      "kind": "list"
+    },
+    {
+      "kind": "heading",
+      "level": 2,
+      "text": "Final check before you launch"
+    },
+    {
+      "content": [
+        {
+          "text": "Open the site on your own phone using mobile data, not office Wi-Fi. Tap the call button, tap the WhatsApp button, read the full menu, and check the address and hours. If all of that works in under a minute, your restaurant website is ready for customers. For plan details, start with "
+        },
+        {
+          "href": "shared-hosting.html",
+          "text": "shared hosting"
+        },
+        {
+          "text": " or "
+        },
+        {
+          "href": "wordpress-hosting.html",
+          "text": "WordPress hosting"
+        },
+        {
+          "text": ", and use the 30-day money-back guarantee period to test everything properly."
+        }
+      ],
+      "kind": "paragraph"
+    }
+  ],
+  "canonical": "https://zedgehost.com/blog-make-website-restaurant-pakistan-2027.html",
+  "category": "Business Websites",
+  "crumb": "Restaurant website 2027",
+  "cta": {
+    "content": [
+      {
+        "strong": true,
+        "text": "Put your menu online this week."
+      },
+      {
+        "text": " ZedgeHost hosting starts at Rs 1,499 per year with free SSL, free cPanel, weekly backups, free migration, 24/7 support and PKR payments."
+      }
+    ],
+    "cta": {
+      "href": "wordpress-hosting.html",
+      "label": "See WordPress hosting"
+    }
+  },
+  "date": "1 January 2027",
+  "dateISO": "2027-01-01",
+  "description": "How to make a website for a restaurant in Pakistan in 2027: domain, hosting from Rs 1,499 per year, online menu pages, WhatsApp ordering, location details and first year cost.",
+  "faq": [
+    {
+      "a": "At ZedgeHost, Starter hosting is Rs 1,499 per year and a .com domain is Rs 2,999 for the first year, so the first year total is Rs 4,498 if you build it yourself with WordPress. Business hosting is Rs 3,999 per year and includes a free .com domain for the first year.",
+      "q": "How much does a restaurant website cost in Pakistan in 2027?"
+    },
+    {
+      "a": "Yes. The simplest start is a menu page with a clear WhatsApp order button and your phone number, so orders come to a number your staff already checks. Full online checkout with a cart can be added later with WooCommerce when order volume justifies it.",
+      "q": "Can customers order food from a simple restaurant website?"
+    },
+    {
+      "a": "A single restaurant site with menu pages and photos fits Starter hosting at Rs 1,499 per year. Choose Standard at Rs 2,999 per year if you plan separate sites for branches, or Business at Rs 3,999 per year for up to 20 websites and a free .com domain for the first year.",
+      "q": "Which hosting plan does a restaurant website need?"
+    },
+    {
+      "a": "Both work. A .com is familiar and registers at Rs 2,999 for the first year at ZedgeHost, renewing at Rs 3,999 per year. A .pk domain signals a local business and costs Rs 4,999 for 2 years. Pick the name customers can spell easily on the phone.",
+      "q": "Should a restaurant use a .com or .pk domain?"
+    },
+    {
+      "a": "Yes. SSL shows the padlock in the browser and protects contact and order forms. Every ZedgeHost plan includes free SSL, so there is no extra certificate cost on top of hosting.",
+      "q": "Does a restaurant website need SSL?"
+    }
+  ],
+  "h1": "How to Make a Website for a Restaurant in Pakistan in 2027: Menu, Orders and Cost",
+  "hero": {
+    "alt": "How to make a website for a restaurant in Pakistan in 2027",
+    "src": "/assets/img/hosting.webp"
+  },
+  "readTime": "6 min read",
+  "robots": "index, follow, max-image-preview:large",
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "author": {
+        "@type": "Organization",
+        "name": "ZedgeHost Team"
+      },
+      "dateModified": "2027-01-01",
+      "datePublished": "2027-01-01",
+      "description": "How to make a website for a restaurant in Pakistan in 2027: domain, hosting from Rs 1,499 per year, online menu pages, WhatsApp ordering, location details and first year cost.",
+      "headline": "How to Make a Website for a Restaurant in Pakistan in 2027: Menu, Orders and Cost",
+      "image": "https://zedgehost.com/assets/img/hosting.webp",
+      "mainEntityOfPage": "https://zedgehost.com/blog-make-website-restaurant-pakistan-2027.html",
+      "publisher": {
+        "@type": "Organization",
+        "name": "ZedgeHost",
+        "url": "https://zedgehost.com/"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At ZedgeHost, Starter hosting is Rs 1,499 per year and a .com domain is Rs 2,999 for the first year, so the first year total is Rs 4,498 if you build it yourself with WordPress. Business hosting is Rs 3,999 per year and includes a free .com domain for the first year."
+          },
+          "name": "How much does a restaurant website cost in Pakistan in 2027?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The simplest start is a menu page with a clear WhatsApp order button and your phone number, so orders come to a number your staff already checks. Full online checkout with a cart can be added later with WooCommerce when order volume justifies it."
+          },
+          "name": "Can customers order food from a simple restaurant website?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A single restaurant site with menu pages and photos fits Starter hosting at Rs 1,499 per year. Choose Standard at Rs 2,999 per year if you plan separate sites for branches, or Business at Rs 3,999 per year for up to 20 websites and a free .com domain for the first year."
+          },
+          "name": "Which hosting plan does a restaurant website need?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both work. A .com is familiar and registers at Rs 2,999 for the first year at ZedgeHost, renewing at Rs 3,999 per year. A .pk domain signals a local business and costs Rs 4,999 for 2 years. Pick the name customers can spell easily on the phone."
+          },
+          "name": "Should a restaurant use a .com or .pk domain?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. SSL shows the padlock in the browser and protects contact and order forms. Every ZedgeHost plan includes free SSL, so there is no extra certificate cost on top of hosting."
+          },
+          "name": "Does a restaurant website need SSL?"
+        }
+      ]
+    }
+  ],
+  "slug": "blog-make-website-restaurant-pakistan-2027",
+  "title": "How to Make a Website for a Restaurant in Pakistan in 2027: Menu, Orders and Cost | ZedgeHost Blog"
+}
